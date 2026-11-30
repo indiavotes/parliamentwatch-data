@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7334,
-    "shards": 7334,
+    "records_with_text": 7337,
+    "shards": 7337,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 124969,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7334,
-    "txt_files_removed": 0
+    "txt_files_removed": 3
   },
   "shard_stride": 250,
   "shards": [
@@ -7231,6 +7231,11 @@
       "bytes": 2778
     },
     {
+      "file": "texts-158-2026-0008.json",
+      "count": 1,
+      "bytes": 27557
+    },
+    {
       "file": "texts-159-1980-0007.json",
       "count": 1,
       "bytes": 34353
@@ -7304,6 +7309,11 @@
       "file": "texts-159-2024-0008.json",
       "count": 1,
       "bytes": 9173
+    },
+    {
+      "file": "texts-159-2026-0008.json",
+      "count": 1,
+      "bytes": 27371
     },
     {
       "file": "texts-16-1953-0007.json",
@@ -7539,6 +7549,11 @@
       "file": "texts-160-2025-0008.json",
       "count": 1,
       "bytes": 8777
+    },
+    {
+      "file": "texts-160-2026-0008.json",
+      "count": 1,
+      "bytes": 74330
     },
     {
       "file": "texts-161-1980-0007.json",

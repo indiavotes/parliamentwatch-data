@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-11-30T03:24:18Z",
+  "scraped_at": "2026-11-30T17:07:33Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
-    "bills": 9928,
-    "with_intro_pdf": 7481,
-    "with_canonical_pdf": 7510,
-    "with_text": 7334,
+    "bills": 9931,
+    "with_intro_pdf": 7484,
+    "with_canonical_pdf": 7513,
+    "with_text": 7337,
     "became_law": 3458,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -15,7 +15,7 @@
     "Lapsed": 4617,
     "Assented": 3401,
     "Pending": 702,
-    "(null)": 394,
+    "(null)": 397,
     "Withdrawn": 363,
     "Removed": 226,
     "Passed": 172,
@@ -23,7 +23,7 @@
   },
   "by_type": {
     "Private Member": 5495,
-    "Government": 4432,
+    "Government": 4435,
     "(null)": 1
   },
   "year_range": {
@@ -4156,6 +4156,9 @@
     "158_2025_L": {
       "bundled": true
     },
+    "158_2026_L": {
+      "url": "text/158_2026_L.txt"
+    },
     "159_1980_L": {
       "bundled": true
     },
@@ -4200,6 +4203,9 @@
     },
     "159_2024_L": {
       "bundled": true
+    },
+    "159_2026_L": {
+      "url": "text/159_2026_L.txt"
     },
     "15_1953_L": {
       "bundled": true
@@ -4359,6 +4365,9 @@
     },
     "160_2025_L": {
       "bundled": true
+    },
+    "160_2026_L": {
+      "url": "text/160_2026_L.txt"
     },
     "161_1980_L": {
       "bundled": true
