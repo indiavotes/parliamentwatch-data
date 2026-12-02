@@ -1103,8 +1103,8 @@
       "billIntroducedBy": null,
       "billIntroducedDate": "2026-11-30 00:00:00.0",
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS UNION11302026124532PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
+      "billPassedInLSDate": "2026-12-01 00:00:00.0",
+      "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1601222026100613AM.pdf?source=legislation",
       "billPassedInRSDate": null,
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
@@ -1117,7 +1117,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Passed",
       "compositeId": "160_2026_L"
     },
     {
@@ -1131,8 +1131,8 @@
       "billIntroducedBy": null,
       "billIntroducedDate": "2026-11-30 00:00:00.0",
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/As intro DELI11302026124247PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
+      "billPassedInLSDate": "2026-12-01 00:00:00.0",
+      "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1591222026100549AM.pdf?source=legislation",
       "billPassedInRSDate": null,
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
@@ -1145,7 +1145,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Passed",
       "compositeId": "159_2026_L"
     },
     {
@@ -1159,8 +1159,8 @@
       "billIntroducedBy": null,
       "billIntroducedDate": "2026-11-30 00:00:00.0",
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as intro11302026123910PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
+      "billPassedInLSDate": "2026-12-01 00:00:00.0",
+      "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/1581222026100519AM.pdf?source=legislation",
       "billPassedInRSDate": null,
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
@@ -1173,7 +1173,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Passed",
       "compositeId": "158_2026_L"
     },
     {
@@ -1509,7 +1509,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": "Pending",
+      "status": "Withdrawn",
       "compositeId": "109_2026_L"
     },
     {
@@ -1537,7 +1537,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": "Pending",
+      "status": "Withdrawn",
       "compositeId": "108_2026_L"
     },
     {

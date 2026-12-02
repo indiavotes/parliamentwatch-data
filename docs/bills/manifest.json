@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-02T00:01:56Z",
+  "scraped_at": "2026-12-02T06:57:42Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 9931,
@@ -14,11 +14,11 @@
   "by_status": {
     "Lapsed": 4617,
     "Assented": 3401,
-    "Pending": 702,
-    "(null)": 397,
-    "Withdrawn": 363,
+    "Pending": 700,
+    "(null)": 394,
+    "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 172,
+    "Passed": 175,
     "Negatived": 53
   },
   "by_type": {
