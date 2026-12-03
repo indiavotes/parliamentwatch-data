@@ -1,11 +1,59 @@
 {
   "version": "1.2",
-  "generated_at": "2026-12-03T10:17:42Z",
+  "generated_at": "2026-12-03T14:05:44Z",
   "lok_sabhas": [
     18
   ],
   "total_reports": 14797,
   "total_with_text": 14587,
-  "search_bundle": null,
-  "search_index": null
+  "search_bundle": {
+    "shard_count": 6,
+    "shards": [
+      "search-bundle-00.json",
+      "search-bundle-01.json",
+      "search-bundle-02.json",
+      "search-bundle-03.json",
+      "search-bundle-04.json",
+      "search-bundle-05.json"
+    ],
+    "shard_sizes": {
+      "search-bundle-00.json": 13306923,
+      "search-bundle-01.json": 12414879,
+      "search-bundle-02.json": 12845623,
+      "search-bundle-03.json": 12982921,
+      "search-bundle-04.json": 13100976,
+      "search-bundle-05.json": 13036354
+    },
+    "total": 14587,
+    "truncated": 14251,
+    "head_chars": 5000,
+    "size_bytes": 77687676,
+    "max_shard_bytes": 13306923
+  },
+  "search_index": {
+    "shard_count": 6,
+    "shards": [
+      "search-index-00.json",
+      "search-index-01.json",
+      "search-index-02.json",
+      "search-index-03.json",
+      "search-index-04.json",
+      "search-index-05.json"
+    ],
+    "shard_sizes": {
+      "search-index-00.json": 20937617,
+      "search-index-01.json": 15637698,
+      "search-index-02.json": 19470736,
+      "search-index-03.json": 15998475,
+      "search-index-04.json": 15086307,
+      "search-index-05.json": 17064623
+    },
+    "report_count": 14587,
+    "vocab_size": 405620,
+    "total_postings": 30611356,
+    "size_bytes": 104195456,
+    "max_shard_bytes": 20937617,
+    "freq_cutoff_low": 2,
+    "freq_cutoff_high": 13128
+  }
 }
