@@ -49,7 +49,7 @@ sys.path.insert(0, str(ROOT))   # so `from bills.sansad.scraper import ...` work
 
 from parliamentwatch_text_shards import (  # noqa: E402
     write_text_shards, consolidate_markers, load_markers, write_json_idempotent,
-    load_bundled_ids,
+    load_bundled_ids, read_shard_texts, shard_text_heads,
 )
 from bills.sansad.scraper import (  # noqa: E402
     SCRAPER_VERSION,
@@ -710,22 +710,19 @@ def build_search_bundle(records: list[dict]) -> Optional[dict]:
 
     Returns shard-stats dict (used by meta.json), or None if no texts yet.
     """
-    if not TEXT_DIR.exists():
-        return None
+    # Texts come from the text shards (key = compositeId), written earlier
+    # in this build.
+    heads = shard_text_heads(DOCS, _HEAD_CHARS)
 
     entries = []
     truncated = 0
     for r in records:
         cid = r["compositeId"]
-        text_path = TEXT_DIR / f"{cid}.txt"
-        if not text_path.exists():
+        got = heads.get(cid)
+        if got is None:
             continue
-        try:
-            text = text_path.read_text(encoding="utf-8", errors="replace")
-        except Exception:
-            continue
-        head = text[:_HEAD_CHARS]
-        if len(text) > _HEAD_CHARS:
+        head, was_truncated = got
+        if was_truncated:
             truncated += 1
         entries.append({
             "key":   f"bills|{cid}",
@@ -799,23 +796,16 @@ def build_search_index(records: list[dict]) -> Optional[dict]:
 
     Returns shard-stats dict, or None if no texts yet.
     """
-    if not TEXT_DIR.exists():
-        return None
-
     # composite-id → record (for billName lookups not used here, but cheap).
     records_by_cid = {r["compositeId"]: r for r in records}
 
     docs: list[tuple[str, set[str]]] = []
     df: dict[str, int] = {}
 
-    for text_file in sorted(TEXT_DIR.glob("*.txt")):
-        cid = text_file.stem
+    # Texts come from the text shards (key = compositeId).
+    for cid, text in read_shard_texts(DOCS):
         if cid not in records_by_cid:
-            # Stale text file — bill was removed from the index. Skip.
-            continue
-        try:
-            text = text_file.read_text(encoding="utf-8", errors="replace")
-        except Exception:
+            # Stale text — bill was removed from the index. Skip.
             continue
         tokens: set[str] = set()
         for m in _TOKEN_RE.finditer(text.lower()):

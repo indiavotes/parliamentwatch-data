@@ -628,3 +628,54 @@ def write_json_idempotent(
     with open(p, "w", encoding="utf-8") as f:
         json.dump(content, f, ensure_ascii=False, indent=indent)
     return True
+
+
+# ── Reading texts back for the search builders ────────────────────────────
+#
+# Until 2026-12-03 the search-bundle and search-index builders read only
+# loose text/<id>.txt files. Since the 2026-05-14 cleanup those files are
+# moved into texts-*.json shards by the same derive run, before the search
+# step, so the builders found nothing, returned None, and meta.json carried
+# `search_bundle: null` / `search_index: null`. The app then fell back to
+# title-only search for DRSC, CAG, LC, FC and Bills for six and a half months.
+# These readers give the builders the same text the app reads.
+
+def read_shard_texts(corpus_docs_dir: Path):
+    """Yield (key, text) for every record held in the text shards.
+
+    Reads one shard file at a time, so memory stays at one shard. Records
+    whose value is the R2 sentinel (text not inlined) are skipped.
+    """
+    corpus_docs_dir = Path(corpus_docs_dir)
+    meta_path = corpus_docs_dir / _meta_filename()
+    if not meta_path.exists():
+        return
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return
+    for entry in sorted(meta.get("shards", []), key=lambda e: e.get("file", "")):
+        sp = corpus_docs_dir / entry.get("file", "")
+        if not sp.exists():
+            continue
+        try:
+            with open(sp, "r", encoding="utf-8") as f:
+                records = json.load(f).get("records") or {}
+        except (OSError, json.JSONDecodeError):
+            continue
+        for key in sorted(records):
+            value = records[key]
+            if isinstance(value, str):
+                yield key, value
+
+
+def shard_text_heads(corpus_docs_dir: Path, head_chars: int) -> dict:
+    """{key: (first head_chars characters, whether the text was longer)}.
+
+    For the search-bundle builders, which need only the head of each text.
+    Keeping heads, not whole texts, bounds memory on the large corpora.
+    """
+    return {
+        key: (text[:head_chars], len(text) > head_chars)
+        for key, text in read_shard_texts(corpus_docs_dir)
+    }

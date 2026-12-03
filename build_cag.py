@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))   # so `from cag.scraper import ...` works
 
 from parliamentwatch_text_shards import (
     write_text_shards, consolidate_markers, load_markers, write_json_idempotent,
-    load_bundled_ids,
+    load_bundled_ids, read_shard_texts, shard_text_heads,
 )
 from cag.scraper import (
     BASE_URL, LISTING_URL, DETAIL_URL_FMT,
@@ -624,22 +624,18 @@ def _delete_legacy(path: Path) -> None:
 
 def build_search_bundle(reports: dict[int, dict],
                         docs_per_shard: int = DOCS_PER_SHARD) -> dict | None:
-    """Title + first N chars per report, sharded."""
-    if not TEXT_DIR.exists():
-        return None
+    """Title + first N chars per report, sharded. Texts come from the
+    text shards, which the derive phase writes before this step."""
+    heads = shard_text_heads(DOCS, _HEAD_CHARS)
 
     entries = []
     truncated = 0
     for rid, meta in reports.items():
-        text_path = TEXT_DIR / f"{rid}.txt"
-        if not text_path.exists():
+        got = heads.get(str(rid))
+        if got is None:
             continue
-        try:
-            text = text_path.read_text(encoding="utf-8", errors="replace")
-        except Exception:
-            continue
-        head = text[:_HEAD_CHARS]
-        if len(text) > _HEAD_CHARS:
+        head, was_truncated = got
+        if was_truncated:
             truncated += 1
         entries.append({"key": f"cag|{rid}", "title": meta.get("title", ""), "head": head})
 
@@ -690,19 +686,12 @@ def build_search_bundle(reports: dict[int, dict],
 
 def build_search_index(docs_per_shard: int = DOCS_PER_SHARD) -> dict | None:
     """Inverted token index over full body, sharded. Each shard carries the
-    full vocab; postings are doc-local within the shard."""
-    if not TEXT_DIR.exists():
-        return None
-
+    full vocab; postings are doc-local within the shard. Texts come from
+    the text shards, which the derive phase writes before this step."""
     docs: list[tuple[str, set[str]]] = []
     df: dict[str, int] = {}
 
-    for text_file in sorted(TEXT_DIR.glob("*.txt")):
-        rid = text_file.stem
-        try:
-            text = text_file.read_text(encoding="utf-8", errors="replace")
-        except Exception:
-            continue
+    for rid, text in read_shard_texts(DOCS):
         tokens: set[str] = set()
         for m in _TOKEN_RE.finditer(text.lower()):
             t = m.group(0)

@@ -42,7 +42,7 @@ sys.path.insert(0, str(ROOT))   # so `from fc.scraper import ...` works
 
 from parliamentwatch_text_shards import (
     write_text_shards, consolidate_markers, load_markers, write_json_idempotent,
-    load_bundled_ids,
+    load_bundled_ids, read_shard_texts, shard_text_heads,
 )
 from fc.scraper import (
     BASE_URL, REPORTS_API,
@@ -522,28 +522,23 @@ def _report_key(cmt: str, r: dict) -> str:
 
 def build_search_bundle(reports: dict[str, list[dict]],
                         docs_per_shard: int = DOCS_PER_SHARD) -> dict | None:
-    """Title + first N chars per report, sharded."""
-    if not TEXT_DIR.exists():
-        return None
+    """Title + first N chars per report, sharded. Texts come from the
+    text shards (key "<committee>|<file_id>"), written earlier in derive."""
     entries = []
     truncated = 0
     HEAD = 5000
+    heads = shard_text_heads(DOCS, HEAD)
     for cmt, items in reports.items():
-        cmt_text_dir = TEXT_DIR / cmt
         for r in items:
             ls = r.get("lok_sabha"); num = r.get("report_number")
             if ls is None or num is None:
                 continue
             fid = file_id(int(ls), int(num))
-            text_path = cmt_text_dir / f"{fid}.txt"
-            if not text_path.exists():
+            got = heads.get(f"{cmt}|{fid}")
+            if got is None:
                 continue
-            try:
-                text = text_path.read_text(encoding="utf-8", errors="replace")
-            except Exception:
-                continue
-            head = text[:HEAD]
-            if len(text) > HEAD: truncated += 1
+            head, was_truncated = got
+            if was_truncated: truncated += 1
             entries.append({
                 "k":     _report_key(cmt, r),
                 "t":     r.get("title", ""),
@@ -597,36 +592,18 @@ def build_search_index(docs_per_shard: int = DOCS_PER_SHARD) -> dict | None:
     Postings encode the doc-indices (into report_keys) where each
     vocab token appears at least once.
     """
-    if not TEXT_DIR.exists():
-        return None
-    # Gather all (text, report_key) pairs in deterministic order.
+    # Gather all (report_key, text) pairs from the text shards (key
+    # "<committee>|LS18_7"), written earlier in derive.
     docs: list[tuple[str, str]] = []
-    for cmt in sorted(COMMITTEES):
-        cmt_text_dir = TEXT_DIR / cmt
-        if not cmt_text_dir.exists():
+    for key, text in read_shard_texts(DOCS):
+        cmt, _, stem = key.partition("|")
+        if cmt not in COMMITTEES:
             continue
-        # Order: LS desc, num desc within committee (matches reports.json).
-        files = list(cmt_text_dir.glob("*.txt"))
-        def _sort_key(p: Path):
-            stem = p.stem  # "LS18_7"
-            try:
-                ls, num = stem.removeprefix("LS").split("_", 1)
-                return (-int(ls), -int(num))
-            except Exception:
-                return (0, 0)
-        files.sort(key=_sort_key)
-        for path in files:
-            stem = path.stem
-            try:
-                ls, num = stem.removeprefix("LS").split("_", 1)
-                rk = f"fc|{cmt}|{ls}|{num}"
-            except Exception:
-                continue
-            try:
-                text = path.read_text(encoding="utf-8", errors="replace")
-            except Exception:
-                continue
-            docs.append((rk, text))
+        try:
+            ls, num = stem.removeprefix("LS").split("_", 1)
+        except ValueError:
+            continue
+        docs.append((f"fc|{cmt}|{ls}|{num}", text))
     if not docs:
         return None
 

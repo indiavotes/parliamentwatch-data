@@ -27,7 +27,7 @@ from pathlib import Path
 
 from parliamentwatch_text_shards import (
     write_text_shards, consolidate_markers, load_markers, write_json_idempotent,
-    load_bundled_ids,
+    load_bundled_ids, read_shard_texts, shard_text_heads,
 )
 
 # Each corpus's outputs are scoped under `docs/<corpus>/`. DRSC is the
@@ -526,9 +526,9 @@ def _delete_legacy(path: Path) -> None:
 
 def build_search_bundle(head_chars=5000, docs_per_shard=DOCS_PER_SHARD):
     reports = load_existing_reports()
-    text_root = DOCS / "text"
-    if not text_root.exists():
-        return None
+    # Texts come from the text shards (key "<committee>|<file_id>"),
+    # written earlier in derive.
+    heads = shard_text_heads(DOCS, head_chars)
 
     entries = []
     truncated = 0
@@ -542,15 +542,11 @@ def build_search_bundle(head_chars=5000, docs_per_shard=DOCS_PER_SHARD):
             file_id = _file_id(ls, num)
             if file_id is None:
                 continue
-            text_path = text_root / committee_key / f"{file_id}.txt"
-            if not text_path.exists():
+            got = heads.get(f"{committee_key}|{file_id}")
+            if got is None:
                 continue
-            try:
-                text = text_path.read_text(encoding="utf-8", errors="replace")
-            except Exception:
-                continue
-            head = text[:head_chars]
-            if len(text) > head_chars:
+            head, was_truncated = got
+            if was_truncated:
                 truncated += 1
             key = f"{committee_key}|{ls if ls is not None else ''}|{num}"
             entries.append({"key": key, "title": r.get("title", ""), "head": head})
@@ -656,15 +652,10 @@ _MAX_TOKEN_LEN    = 25   # 25+ char tokens are essentially always OCR junk
 
 def build_search_index(docs_per_shard=DOCS_PER_SHARD):
     reports = load_existing_reports()
-    text_root = DOCS / "text"
-    if not text_root.exists():
-        return None
 
-    # First pass: collect (report_key, set_of_tokens) per doc. Sets dedupe
-    # within-doc — we don't store positions or counts, just presence.
-    docs: list[tuple[str, set[str]]] = []   # (report_key, tokens)
-    df: dict[str, int] = {}
-
+    # Map each text-shard key ("<committee>|<file_id>") to its report key,
+    # then stream texts from the shards one file at a time.
+    shard_key_to_report: dict[str, str] = {}
     for committee_key, committee_reports in reports.items():
         for r in committee_reports:
             num = r.get("report_number")
@@ -674,12 +665,17 @@ def build_search_index(docs_per_shard=DOCS_PER_SHARD):
             file_id = _file_id(ls, num)
             if file_id is None:
                 continue
-            text_path = text_root / committee_key / f"{file_id}.txt"
-            if not text_path.exists():
-                continue
-            try:
-                text = text_path.read_text(encoding="utf-8", errors="replace")
-            except Exception:
+            shard_key_to_report[f"{committee_key}|{file_id}"] = (
+                f"{committee_key}|{ls if ls is not None else ''}|{num}")
+
+    # First pass: collect (report_key, set_of_tokens) per doc. Sets dedupe
+    # within-doc — we don't store positions or counts, just presence.
+    docs: list[tuple[str, set[str]]] = []   # (report_key, tokens)
+    df: dict[str, int] = {}
+
+    for shard_key, text in read_shard_texts(DOCS):
+            key = shard_key_to_report.get(shard_key)
+            if key is None:
                 continue
             tokens: set[str] = set()
             for m in _TOKEN_RE.finditer(text.lower()):
@@ -691,7 +687,6 @@ def build_search_index(docs_per_shard=DOCS_PER_SHARD):
                 tokens.add(t)
                 if len(tokens) >= 50000:
                     break
-            key = f"{committee_key}|{ls if ls is not None else ''}|{num}"
             docs.append((key, tokens))
             for t in tokens:
                 df[t] = df.get(t, 0) + 1
