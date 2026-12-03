@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 14587,
-    "shards": 14587,
+    "records_with_text": 14589,
+    "shards": 14589,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 392962,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 14587,
-    "txt_files_removed": 0
+    "txt_files_removed": 2
   },
   "shard_stride": 250,
   "shards": [
@@ -3529,6 +3529,11 @@
       "file": "texts-coal-LS18-3-0000.json",
       "count": 1,
       "bytes": 86
+    },
+    {
+      "file": "texts-coal-LS18-30-0000.json",
+      "count": 1,
+      "bytes": 251981
     },
     {
       "file": "texts-coal-LS18-4-0000.json",
@@ -22484,6 +22489,11 @@
       "file": "texts-energy-LS18-13-0000.json",
       "count": 1,
       "bytes": 105818
+    },
+    {
+      "file": "texts-energy-LS18-14-0000.json",
+      "count": 1,
+      "bytes": 152551
     },
     {
       "file": "texts-energy-LS18-2-0000.json",
