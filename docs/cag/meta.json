@@ -1,9 +1,41 @@
 {
   "version": "1.0",
   "corpus": "cag",
-  "generated_at": "2026-12-03T11:46:15Z",
+  "generated_at": "2026-12-03T13:58:10Z",
   "total_reports": 2862,
   "total_with_text": 2822,
-  "search_bundle": null,
-  "search_index": null
+  "search_bundle": {
+    "shard_count": 2,
+    "shards": [
+      "search-bundle-00.json",
+      "search-bundle-01.json"
+    ],
+    "shard_sizes": {
+      "search-bundle-00.json": 7738045,
+      "search-bundle-01.json": 7578538
+    },
+    "total": 2822,
+    "truncated": 2737,
+    "head_chars": 5000,
+    "size_bytes": 15316583,
+    "max_shard_bytes": 7738045
+  },
+  "search_index": {
+    "shard_count": 2,
+    "shards": [
+      "search-index-00.json",
+      "search-index-01.json"
+    ],
+    "shard_sizes": {
+      "search-index-00.json": 13075225,
+      "search-index-01.json": 13472190
+    },
+    "report_count": 2822,
+    "vocab_size": 243009,
+    "total_postings": 8573588,
+    "size_bytes": 26547415,
+    "max_shard_bytes": 13472190,
+    "freq_cutoff_low": 2,
+    "freq_cutoff_high": 2539
+  }
 }
