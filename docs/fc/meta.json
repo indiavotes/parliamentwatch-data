@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "corpus": "fc",
-  "generated_at": "2026-12-03T10:36:51Z",
+  "generated_at": "2026-12-03T13:59:33Z",
   "total_reports": 818,
   "total_with_text": 816,
   "lok_sabhas": [
@@ -11,6 +11,34 @@
     17,
     18
   ],
-  "search_bundle": null,
-  "search_index": null
+  "search_bundle": {
+    "shard_count": 1,
+    "shards": [
+      "search-bundle-00.json"
+    ],
+    "shard_sizes": {
+      "search-bundle-00.json": 4420906
+    },
+    "total": 816,
+    "truncated": 811,
+    "head_chars": 5000,
+    "size_bytes": 4420906,
+    "max_shard_bytes": 4420906
+  },
+  "search_index": {
+    "shard_count": 1,
+    "shards": [
+      "search-index-00.json"
+    ],
+    "shard_sizes": {
+      "search-index-00.json": 6709214
+    },
+    "report_count": 816,
+    "vocab_size": 58148,
+    "total_postings": 1235520,
+    "size_bytes": 6709214,
+    "max_shard_bytes": 6709214,
+    "freq_cutoff_low": 2,
+    "freq_cutoff_high": 408
+  }
 }
