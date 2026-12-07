@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "generated_at": "2026-12-07T03:50:46Z",
+  "generated_at": "2026-12-07T22:00:00Z",
   "lok_sabhas": [
     18
   ],
@@ -18,7 +18,7 @@
     ],
     "shard_sizes": {
       "search-bundle-00.json": 13307229,
-      "search-bundle-01.json": 12415261,
+      "search-bundle-01.json": 12415249,
       "search-bundle-02.json": 12845727,
       "search-bundle-03.json": 12982919,
       "search-bundle-04.json": 13101091,
@@ -27,7 +27,7 @@
     "total": 14589,
     "truncated": 14253,
     "head_chars": 5000,
-    "size_bytes": 77699120,
+    "size_bytes": 77699108,
     "max_shard_bytes": 13307229
   },
   "search_index": {
