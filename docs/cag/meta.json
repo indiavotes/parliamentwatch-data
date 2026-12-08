@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "corpus": "cag",
-  "generated_at": "2026-12-08T07:48:56Z",
-  "total_reports": 2863,
+  "generated_at": "2026-12-08T21:49:13Z",
+  "total_reports": 2866,
   "total_with_text": 2822,
   "search_bundle": {
     "shard_count": 2,
