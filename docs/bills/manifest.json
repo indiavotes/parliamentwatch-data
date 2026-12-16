@@ -1,13 +1,13 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-16T04:22:37Z",
+  "scraped_at": "2026-12-16T09:34:39Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 9931,
     "with_intro_pdf": 7484,
     "with_canonical_pdf": 7513,
     "with_text": 7337,
-    "became_law": 3458,
+    "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
   },
