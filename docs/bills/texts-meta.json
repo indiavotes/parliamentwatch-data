@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7337,
-    "shards": 7337,
+    "records_with_text": 7342,
+    "shards": 7342,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 205178,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7337,
-    "txt_files_removed": 0
+    "txt_files_removed": 5
   },
   "shard_stride": 250,
   "shards": [
@@ -7736,6 +7736,11 @@
       "bytes": 4819
     },
     {
+      "file": "texts-163-2026-0008.json",
+      "count": 1,
+      "bytes": 130587
+    },
+    {
       "file": "texts-164-1981-0007.json",
       "count": 1,
       "bytes": 7889
@@ -7801,6 +7806,11 @@
       "bytes": 5814
     },
     {
+      "file": "texts-164-2026-0008.json",
+      "count": 1,
+      "bytes": 11851
+    },
+    {
       "file": "texts-165-1981-0007.json",
       "count": 1,
       "bytes": 29267
@@ -7854,6 +7864,11 @@
       "file": "texts-165-2025-0008.json",
       "count": 1,
       "bytes": 4997
+    },
+    {
+      "file": "texts-165-2026-0008.json",
+      "count": 1,
+      "bytes": 7310
     },
     {
       "file": "texts-166-2000-0008.json",
@@ -29121,6 +29136,11 @@
       "bytes": 14126
     },
     {
+      "file": "texts-C-2026-0008.json",
+      "count": 1,
+      "bytes": 20167
+    },
+    {
       "file": "texts-CI-2006-0008.json",
       "count": 1,
       "bytes": 5152
@@ -29129,6 +29149,11 @@
       "file": "texts-CI-2022-0008.json",
       "count": 1,
       "bytes": 5589
+    },
+    {
+      "file": "texts-CI-2026-0008.json",
+      "count": 1,
+      "bytes": 43176
     },
     {
       "file": "texts-CII-2006-0008.json",
