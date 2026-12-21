@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-21T13:14:08Z",
+  "scraped_at": "2026-12-21T18:59:31Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 9936,
@@ -4478,7 +4478,7 @@
       "bundled": true
     },
     "163_2026_L": {
-      "url": "text/163_2026_L.txt"
+      "bundled": true
     },
     "164_1981_L": {
       "bundled": true
@@ -4520,7 +4520,7 @@
       "bundled": true
     },
     "164_2026_L": {
-      "url": "text/164_2026_L.txt"
+      "bundled": true
     },
     "165_1981_L": {
       "bundled": true
@@ -4556,7 +4556,7 @@
       "bundled": true
     },
     "165_2026_L": {
-      "url": "text/165_2026_L.txt"
+      "bundled": true
     },
     "166_2000_L": {
       "bundled": true
@@ -17528,7 +17528,7 @@
       "bundled": true
     },
     "CI_2026_R": {
-      "url": "text/CI_2026_R.txt"
+      "bundled": true
     },
     "CVIII_2022_R": {
       "bundled": true
@@ -17582,7 +17582,7 @@
       "bundled": true
     },
     "C_2026_R": {
-      "url": "text/C_2026_R.txt"
+      "bundled": true
     },
     "III_2000_R": {
       "bundled": true
