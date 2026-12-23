@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 816,
-    "shards": 816,
+    "records_with_text": 818,
+    "shards": 818,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 165907,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 816,
-    "txt_files_removed": 0
+    "txt_files_removed": 2
   },
   "shard_stride": 250,
   "shards": [
@@ -4074,6 +4074,16 @@
       "file": "texts-pac-LS18-55-0000.json",
       "count": 1,
       "bytes": 29472
+    },
+    {
+      "file": "texts-pac-LS18-56-0000.json",
+      "count": 1,
+      "bytes": 102649
+    },
+    {
+      "file": "texts-pac-LS18-57-0000.json",
+      "count": 1,
+      "bytes": 67415
     },
     {
       "file": "texts-pac-LS18-6-0000.json",
