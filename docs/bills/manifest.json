@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-22T16:45:06Z",
+  "scraped_at": "2026-12-23T01:30:35Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
-    "bills": 9936,
-    "with_intro_pdf": 7489,
-    "with_canonical_pdf": 7518,
-    "with_text": 7342,
+    "bills": 9937,
+    "with_intro_pdf": 7490,
+    "with_canonical_pdf": 7519,
+    "with_text": 7343,
     "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -18,12 +18,12 @@
     "(null)": 394,
     "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 175,
+    "Passed": 176,
     "Negatived": 53
   },
   "by_type": {
     "Private Member": 5495,
-    "Government": 4440,
+    "Government": 4441,
     "(null)": 1
   },
   "year_range": {
@@ -4797,6 +4797,9 @@
     },
     "170_2022_L": {
       "bundled": true
+    },
+    "170_2026_L": {
+      "url": "text/170_2026_L.txt"
     },
     "171_1978_L": {
       "bundled": true

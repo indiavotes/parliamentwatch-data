@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7342,
-    "shards": 7342,
+    "records_with_text": 7343,
+    "shards": 7343,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 13383,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7342,
-    "txt_files_removed": 0
+    "txt_files_removed": 1
   },
   "shard_stride": 250,
   "shards": [
@@ -8309,6 +8309,11 @@
       "file": "texts-170-2022-0008.json",
       "count": 1,
       "bytes": 16286
+    },
+    {
+      "file": "texts-170-2026-0008.json",
+      "count": 1,
+      "bytes": 13726
     },
     {
       "file": "texts-171-1978-0007.json",
