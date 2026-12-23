@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-23T01:30:35Z",
+  "scraped_at": "2026-12-23T02:15:40Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 9937,
@@ -4799,7 +4799,7 @@
       "bundled": true
     },
     "170_2026_L": {
-      "url": "text/170_2026_L.txt"
+      "bundled": true
     },
     "171_1978_L": {
       "bundled": true
