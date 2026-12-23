@@ -1,8 +1,8 @@
 {
-  "audited_at": "2026-12-03T20:41:23Z",
+  "audited_at": "2026-12-23T00:39:02Z",
   "totals": {
-    "reports": 14799,
-    "with_text": 14589,
+    "reports": 14802,
+    "with_text": 14592,
     "pypdf_empty_awaiting_ocr": 0,
     "pypdf_error_retryable": 145,
     "ocr_failed_permanent": 0,
