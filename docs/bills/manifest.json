@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-24T12:38:56Z",
+  "scraped_at": "2026-12-24T16:30:09Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 9950,
@@ -4625,7 +4625,7 @@
       "bundled": true
     },
     "167_2026_L": {
-      "url": "text/167_2026_L.txt"
+      "bundled": true
     },
     "168_1992_L": {
       "bundled": true
@@ -7100,7 +7100,7 @@
       "bundled": true
     },
     "233_2024_L": {
-      "url": "text/233_2024_L.txt"
+      "bundled": true
     },
     "234_2015_L": {
       "bundled": true
@@ -7121,7 +7121,7 @@
       "bundled": true
     },
     "234_2024_L": {
-      "url": "text/234_2024_L.txt"
+      "bundled": true
     },
     "235_2015_L": {
       "bundled": true
@@ -7334,7 +7334,7 @@
       "bundled": true
     },
     "240_2024_L": {
-      "url": "text/240_2024_L.txt"
+      "bundled": true
     },
     "241_2015_L": {
       "bundled": true
@@ -9986,7 +9986,7 @@
       "bundled": true
     },
     "35_2024_L": {
-      "url": "text/35_2024_L.txt"
+      "bundled": true
     },
     "35_2025_L": {
       "bundled": true
@@ -16904,7 +16904,7 @@
       "bundled": true
     },
     "93_2024_L": {
-      "url": "text/93_2024_L.txt"
+      "bundled": true
     },
     "94_1952_L": {
       "bundled": true
@@ -17141,7 +17141,7 @@
       "bundled": true
     },
     "96_2024_L": {
-      "url": "text/96_2024_L.txt"
+      "bundled": true
     },
     "96_2025_L": {
       "bundled": true
