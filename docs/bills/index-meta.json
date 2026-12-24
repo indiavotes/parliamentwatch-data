@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-24T02:33:21Z",
+  "scraped_at": "2026-12-24T12:38:56Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "shard_size": 1000,
   "totals": {
-    "bills": 9937,
-    "with_canonical_pdf": 7519,
-    "with_text": 7343
+    "bills": 9950,
+    "with_canonical_pdf": 7526,
+    "with_text": 7350
   },
   "shards": [
     {
@@ -19,12 +19,12 @@
       "file": "index-01.json",
       "count": 1000,
       "newest_billYear": 2022,
-      "oldest_billYear": 2017
+      "oldest_billYear": 2018
     },
     {
       "file": "index-02.json",
       "count": 1000,
-      "newest_billYear": 2017,
+      "newest_billYear": 2018,
       "oldest_billYear": 2015
     },
     {
@@ -55,17 +55,17 @@
       "file": "index-07.json",
       "count": 1000,
       "newest_billYear": 1991,
-      "oldest_billYear": 1979
+      "oldest_billYear": 1980
     },
     {
       "file": "index-08.json",
       "count": 1000,
-      "newest_billYear": 1979,
+      "newest_billYear": 1980,
       "oldest_billYear": 1964
     },
     {
       "file": "index-09.json",
-      "count": 937,
+      "count": 950,
       "newest_billYear": 1964,
       "oldest_billYear": 1952
     }

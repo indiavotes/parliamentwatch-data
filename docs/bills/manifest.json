@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-24T02:33:21Z",
+  "scraped_at": "2026-12-24T12:38:56Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
-    "bills": 9937,
-    "with_intro_pdf": 7490,
-    "with_canonical_pdf": 7519,
-    "with_text": 7343,
+    "bills": 9950,
+    "with_intro_pdf": 7497,
+    "with_canonical_pdf": 7526,
+    "with_text": 7350,
     "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -14,16 +14,16 @@
   "by_status": {
     "Lapsed": 4617,
     "Assented": 3401,
-    "Pending": 705,
-    "(null)": 394,
+    "Pending": 702,
+    "(null)": 406,
     "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 176,
+    "Passed": 180,
     "Negatived": 53
   },
   "by_type": {
-    "Private Member": 5495,
-    "Government": 4441,
+    "Private Member": 5507,
+    "Government": 4442,
     "(null)": 1
   },
   "year_range": {
@@ -4624,6 +4624,9 @@
     "167_2025_L": {
       "bundled": true
     },
+    "167_2026_L": {
+      "url": "text/167_2026_L.txt"
+    },
     "168_1992_L": {
       "bundled": true
     },
@@ -7096,6 +7099,9 @@
     "233_2022_L": {
       "bundled": true
     },
+    "233_2024_L": {
+      "url": "text/233_2024_L.txt"
+    },
     "234_2015_L": {
       "bundled": true
     },
@@ -7113,6 +7119,9 @@
     },
     "234_2022_L": {
       "bundled": true
+    },
+    "234_2024_L": {
+      "url": "text/234_2024_L.txt"
     },
     "235_2015_L": {
       "bundled": true
@@ -7323,6 +7332,9 @@
     },
     "240_2019_L": {
       "bundled": true
+    },
+    "240_2024_L": {
+      "url": "text/240_2024_L.txt"
     },
     "241_2015_L": {
       "bundled": true
@@ -9972,6 +9984,9 @@
     },
     "35_2023_L": {
       "bundled": true
+    },
+    "35_2024_L": {
+      "url": "text/35_2024_L.txt"
     },
     "35_2025_L": {
       "bundled": true
@@ -16888,6 +16903,9 @@
     "93_2023_L": {
       "bundled": true
     },
+    "93_2024_L": {
+      "url": "text/93_2024_L.txt"
+    },
     "94_1952_L": {
       "bundled": true
     },
@@ -17121,6 +17139,9 @@
     },
     "96_2022_L": {
       "bundled": true
+    },
+    "96_2024_L": {
+      "url": "text/96_2024_L.txt"
     },
     "96_2025_L": {
       "bundled": true

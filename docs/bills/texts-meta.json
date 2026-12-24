@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7343,
-    "shards": 7343,
+    "records_with_text": 7350,
+    "shards": 7350,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 150166,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7343,
-    "txt_files_removed": 0
+    "txt_files_removed": 7
   },
   "shard_stride": 250,
   "shards": [
@@ -7981,6 +7981,11 @@
       "bytes": 5302
     },
     {
+      "file": "texts-167-2026-0008.json",
+      "count": 1,
+      "bytes": 95110
+    },
+    {
       "file": "texts-168-1992-0007.json",
       "count": 1,
       "bytes": 3496
@@ -12121,6 +12126,11 @@
       "bytes": 3438
     },
     {
+      "file": "texts-233-2024-0008.json",
+      "count": 1,
+      "bytes": 3318
+    },
+    {
       "file": "texts-234-2015-0008.json",
       "count": 1,
       "bytes": 6374
@@ -12149,6 +12159,11 @@
       "file": "texts-234-2022-0008.json",
       "count": 1,
       "bytes": 6169
+    },
+    {
+      "file": "texts-234-2024-0008.json",
+      "count": 1,
+      "bytes": 4238
     },
     {
       "file": "texts-235-2015-0008.json",
@@ -12484,6 +12499,11 @@
       "file": "texts-240-2019-0008.json",
       "count": 1,
       "bytes": 11757
+    },
+    {
+      "file": "texts-240-2024-0008.json",
+      "count": 1,
+      "bytes": 22218
     },
     {
       "file": "texts-241-2015-0008.json",
@@ -16724,6 +16744,11 @@
       "file": "texts-35-2023-0008.json",
       "count": 1,
       "bytes": 6125
+    },
+    {
+      "file": "texts-35-2024-0008.json",
+      "count": 1,
+      "bytes": 10829
     },
     {
       "file": "texts-35-2025-0008.json",
@@ -28281,6 +28306,11 @@
       "bytes": 19290
     },
     {
+      "file": "texts-93-2024-0008.json",
+      "count": 1,
+      "bytes": 13701
+    },
+    {
       "file": "texts-94-1952-0007.json",
       "count": 1,
       "bytes": 11455
@@ -28669,6 +28699,11 @@
       "file": "texts-96-2022-0008.json",
       "count": 1,
       "bytes": 3296
+    },
+    {
+      "file": "texts-96-2024-0008.json",
+      "count": 1,
+      "bytes": 6093
     },
     {
       "file": "texts-96-2025-0008.json",
