@@ -1,9 +1,9 @@
 {
   "version": "1.0",
   "corpus": "fc",
-  "generated_at": "2026-12-23T15:57:37Z",
-  "total_reports": 820,
-  "total_with_text": 818,
+  "generated_at": "2026-12-24T00:40:36Z",
+  "total_reports": 822,
+  "total_with_text": 820,
   "lok_sabhas": [
     14,
     15,
@@ -17,13 +17,13 @@
       "search-bundle-00.json"
     ],
     "shard_sizes": {
-      "search-bundle-00.json": 4431606
+      "search-bundle-00.json": 4442828
     },
-    "total": 818,
-    "truncated": 813,
+    "total": 820,
+    "truncated": 815,
     "head_chars": 5000,
-    "size_bytes": 4431606,
-    "max_shard_bytes": 4431606
+    "size_bytes": 4442828,
+    "max_shard_bytes": 4442828
   },
   "search_index": {
     "shard_count": 1,
@@ -31,14 +31,14 @@
       "search-index-00.json"
     ],
     "shard_sizes": {
-      "search-index-00.json": 6721672
+      "search-index-00.json": 6738011
     },
-    "report_count": 818,
-    "vocab_size": 58210,
-    "total_postings": 1237847,
-    "size_bytes": 6721672,
-    "max_shard_bytes": 6721672,
+    "report_count": 820,
+    "vocab_size": 58262,
+    "total_postings": 1240972,
+    "size_bytes": 6738011,
+    "max_shard_bytes": 6738011,
     "freq_cutoff_low": 2,
-    "freq_cutoff_high": 409
+    "freq_cutoff_high": 410
   }
 }
