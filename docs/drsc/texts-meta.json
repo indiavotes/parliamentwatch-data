@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 14595,
-    "shards": 14595,
+    "records_with_text": 14598,
+    "shards": 14598,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 579765,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 14595,
-    "txt_files_removed": 0
+    "txt_files_removed": 3
   },
   "shard_stride": 250,
   "shards": [
@@ -45629,6 +45629,21 @@
       "file": "texts-labour-LS18-20-0000.json",
       "count": 1,
       "bytes": 203145
+    },
+    {
+      "file": "texts-labour-LS18-21-0000.json",
+      "count": 1,
+      "bytes": 257237
+    },
+    {
+      "file": "texts-labour-LS18-22-0000.json",
+      "count": 1,
+      "bytes": 129298
+    },
+    {
+      "file": "texts-labour-LS18-23-0000.json",
+      "count": 1,
+      "bytes": 204478
     },
     {
       "file": "texts-labour-LS18-3-0000.json",
