@@ -1,0 +1,301 @@
+10
+10 of 2017.
+5
+Definitions.
+Short title and 
+commencement.
+As introduced in Lok Sabha
+Bill No. 189 of 2025
+THE MENTAL HEALTHCARE (AMENDMENT) BILL, 2025
+By
+Shri G.M. Harish BaLaYoGi, M.P. 
+a
+BILL
+to amend the Mental Healthcare Act, 2017
+Be it enacted by Parliament in the Seventy-sixth Year of the Republic of India 
+as follows:—
+1. (1) This Act may be called the Mental Healthcare (Amendment) Act, 2025.
+(2) It shall come into force on such date as the Central Government may, by 
+notification in the Official Gazette, appoint.
+2. In section 2 of the Mental Healthcare Act, 2017 (hereinafter referred to as 
+principal Act), in sub-section (1)—
+(a) after clause (g), the following clause shall be inserted, namely:—
+“(ga) “digital conversational service” means any software application, 
+web-based or mobile-based platform, or other digital system that employs 
+artificial-intelligence or automated conversational capability to engage 
+Amendment 
+of section 2.
+
+2
+5
+10
+20
+25
+30
+40
+35
+15
+Amendment 
+of section 23.
+Insertion of 
+new  
+Chapter XA.
+Flagging and 
+Intervention 
+Duties of 
+Intermediaries.
+with users in matters relating but not limited to mental health, emotional 
+wellbeing, counselling, self-help, or psychological support;”;
+(b) after clause (h), the following clause shall be inserted, namely:—
+“(ha) “flag” means recording and internal escalation of a self-harm risk 
+conversation by the intermediary in accordance with section 72A;”; and
+(hb) “imminent and serious risk” means a risk where there are 
+reasonable grounds to believe that death or bodily harm to the user or to 
+any other individual is likely to occur within seventy-two hours;”;
+(c) after clause (i), the following clause shall be inserted, namely:—
+“(ia) “intermediary” shall have the meaning assigned to it in the 
+Information Technology Act, 2000;”;
+(d) after clause (y), the following clause shall be inserted, namely:—
+“(ya) “qualified authority” means the authority, helpline or body 
+notified by the Central Government or State Mental Health Authority  
+under section 45 to receive and respond to cases of self-harm risk  
+conversation alerts and which shall be bound by the confidentiality 
+provisions of section 23;”; and
+(e) after clause (zb), the following clause shall be inserted, namely:—
+“(zc)“self-harm risk conversation” means an interaction in which the 
+intermediary, through reasonable algorithmic detection or human review, 
+identifies a clear expression of intent, plan or preparation by the user to 
+cause death or bodily harm to himself or to any other individual;.”.
+3. In section 23 of the principal Act, after sub-section (2), the following provision 
+shall be inserted:—
+“(3) Provided that nothing in this section shall prevent a digital conversational 
+service intermediary from reporting information in accordance with Chapter 
+XA for the purpose of preventing an imminent and serious risk of death or 
+bodily harm to the user or other individual, subject to the principle of minimal 
+disclosure necessary to avert such risk and to the safeguards therein.”.
+4. After Chapter X, of the principal Act, the following new Chapter shall be 
+inserted, namely:—
+“CHAPTER XA
+DiGitaL MentaL-HeaLth ConversationaL Services
+72A. (1) Every intermediary whose digital conversational service is accessible 
+to users located in India shall implement reasonable technical and organisational 
+measures to detect, flag, and respond to self-harm risk conversations in such manner 
+as may be prescribed.
+(2) Every intermediary shall upon detection of self-harm vide conservation 
+under sub-section (1)—
+(a) immediately present to the user a clear and compassionate prompt 
+indicating risk detection and offering connection to crisis helplines or qualified 
+professionals;
+21 of 2000.
+
+3
+5
+10
+20
+25
+35
+30
+40
+15
+Safeguards 
+and Rights of 
+Users.
+Oversight, 
+coordination 
+and  
+intergovernmental 
+cooperation.
+Self-harbour 
+and liability.
+(b) ensure that minimal necessary details of the incident are securely 
+transmitted to a qualified authority for outreach and support,—
+(i) upon obtaining the express consent of the user; or
+(ii) where the intermediary reasonably determines that there is imminent 
+and serious risk, even without such consent, but only after confirmation by 
+a trained human reviewer; and
+(c) maintain encrypted records of such interactions only for such period as 
+is necessary for crisis resolution.
+(3) No Intermediary shall use flagged information for advertising, profiling, or 
+algorithmic training unrelated to safety purposes.
+(4) The detection, flagging under this section shall be deemed as processing of 
+personal data under section 7(f) of the Digital Personal Data Protection Act, 2023.
+(5) Nothing in this Chapter shall derogate from obligations under the Digital 
+Personal Data Protection Act, 2023, the Information Technology Act, 2000 or any 
+law regulating intermediaries, and shall be read harmoniously therewith.
+72B. (1) An user whose conversation has been flagged under section 72A shall 
+have the right to—
+(a) be informed of such flagging, unless disclosure would aggravate 
+imminent and serious risk of harm;
+(b) request review and deletion of the record once the crisis has been 
+resolved; and
+(c) receive a copy of information transmitted, subject to the 
+confidentiality of third parties.
+(2) The flagging or reporting under this Chapter shall not by itself constitute 
+ground for discrimination, denial of service, or punitive action against the user.
+(6) All data transmitted under this Chapter shall be handled in accordance 
+with the provision of Digital Personal Data Protection Act, 2023 and any rules 
+made thereunder.
+72C. (1) The Central Authority shall, in consultation with the Ministry of 
+Electronics and Information Technology and the State Mental Health Authorities, 
+prescribe standards and protocols, including provisions relating to:—
+(a) Algorithmic detection and human review of imminent and serious risk 
+conversations;
+(b) secure reporting and communication with qualified authorities;
+(c) data protection, audit, and record retention; and
+(d) training, capacity building, and certification of human reviewers and 
+crisis-response personnel.
+(2) State Authorities shall designate nodal crisis-response centres to receive 
+alerts and coordinate local intervention.
+72D. (1) Nothing in this Chapter shall affect the safe harbour protections 
+available to intermediaries under section 79 of the Information Technology  
+
+4
+5
+10Application of 
+Chapter XA.
+Power to 
+make rules 
+under this 
+Chapter.
+Act, 2000, and all appeals or proceedings arising under this Chapter shall be 
+governed by the provisions of that Act and the rules made thereunder.
+(2) Where an intermediary wilfully or negligently fails to implement reasonable 
+measures under section 72A, the Central Authority may, after giving opportunity of 
+hearing, impose an administrative penalty in proportion to the turnover and scale of 
+the intermediary not exceeding one crore rupees.
+72E. The Central Government may, in consultation with the Central Authority 
+and the Ministry of Electronics and Information Technology, make rules to carry 
+out the purposes of this Chapter and every such rule shall be laid before Parliament.
+72F. The provisions of this Chapter shall be applicable to every intermediary 
+whose digital conversational services are accessible to persons located in India. 
+Central Government may, in consultation with the Central Mental Health Authority 
+and the Ministry of Electronics and Information Technology, make rules to carry 
+out the purposes of this Chapter and every such rule shall be laid before Parliament.
+
+5
+STATEMENT OF OBJECTS AND REASONS
+The rapid advancement of artificial intelligence (AI) and digital conversational 
+technologies has led to their increasing application in the field of mental health. 
+These systems, often presented as chatbots or virtual companions, are increasingly 
+being sought for emotional support, counselling and even forms of therapy. While 
+such technologies offer accessibility, anonymity and immediacy of engagement, 
+their unregulated and autonomous use in matters relating to mental health raises 
+serious ethical, clinical and safety concerns.
+A substantial proportion of the population continues to face barriers in accessing 
+qualified mental health professionals due to financial constraints, social stigma and 
+the shortage of trained human resources. In this context, AI-driven conversational 
+systems have emerged as a convenient and seemingly compassionate alternative. 
+Several independent studies indicate that emotional interaction with AI has become 
+a mainstream phenomenon among young Indians, with nearly 57 per cent reporting 
+the use of AI tools for emotional support during stress or loneliness. This growing 
+dependence on unsupervised systems highlights the emergence of AI as an informal 
+substitute for mental health support.
+However, such systems are neither medically trained nor clinically supervised 
+and they operate without ethical accountability. Their responses are generated 
+through probabilistic algorithms rather than therapeutic assessment or professional 
+judgment. Consequently, their outputs can be inconsistent, unverified, and, in  
+high-stakes circumstances, potentially harmful. Instances have been recorded where 
+AI chatbots have produced content that encourages self-harm, facilitates unsafe 
+behaviour, reinforces delusional beliefs or disseminates misinformation under the 
+guise of support. The risks are particularly grave when persons in distress rely on 
+such systems during mental health crises, with some cases reportedly resulting in 
+tragic outcomes.
+At present, India lacks a statutory framework governing the use of AI-based 
+conversational systems in mental health contexts. The Mental Healthcare Act, 2017, 
+while establishing a rights-based foundation for mental healthcare delivery, does 
+not envisage the integration of autonomous AI systems within the mental health 
+ecosystem. In the absence of prescribed standards, crisis-intervention protocols, or 
+accountability mechanisms, such systems operate outside the ambit of professional 
+ethics and regulatory oversight.
+Accordingly, this Bill seeks to amend the Mental Healthcare Act, 2017 to 
+establish a statutory framework for the responsible, ethical and safe use of artificial-
+intelligence-based digital conversational systems in the mental health domain and 
+to ensure that such technologies are integrated into mental healthcare delivery in a 
+manner consistent with professional accountability, user safety and the rights based 
+principles of the Act.
+Hence, this Bill.
+New DeLhi; G. M. HARISH BALAYOGI
+November 10, 2025
+
+6
+MEMORANDUM REGARDING DELEGATED LEGISLATION
+Clause 3 of the Bill vide proposed section 72C empowers the Central Authority 
+to make rules for carrying out the purposes of this Bill. As the rules will relate to 
+matters of detail only, the delegation of legislative power is of a normal character.
+
+7
+Definitions.
+ANNEXURE
+[Extract from the MentaL HeaLthcare Act, 2017]
+(10 of 2017)
+*  * * * *
+2. (1) In this Act, unless the context otherwise requires,—
+*  * * * *
+(g) “clinical psychologist” means a person— 
+(i) having a recognised qualification in Clinical Psychology from an 
+institution approved and recognised, by the Rehabilitation Council of India, 
+constituted under section 3 of the Rehabilitation Council of India Act, 1992 
+(34 of 1992); or 
+(ii) having a Post-Graduate degree in Psychology or Clinical Psychology 
+or Applied Psychology and a Master of Philosophy in Clinical Psychology 
+or Medical and Social Psychology obtained after completion of a full time 
+course of two years which includes supervised clinical training from any 
+University recognised by the University Grants Commission established 
+under the University Grants Commission Act, 1956 (3 of 1956) and 
+approved and recognised by the Rehabilitation Council of India Act, 1992 
+(34 of 1992) or such recognised qualifications as may be prescribed;
+(h) “family” means a group of persons related by blood, adoption or 
+marriage;
+(i) “informed consent” means consent given for a specific intervention, 
+without any force, undue influence, fraud, threat, mistake or misrepresentation, 
+and obtained after disclosing to a person adequate information including risks 
+and benefits of, and alternatives to, the specific intervention in a language and 
+manner understood by the person;
+*  * * * *
+(q) “mental health nurse” means a person with a diploma or degree in 
+general nursing or diploma or degree in psychiatric nursing recognised by the 
+Nursing Council of India established under the Nursing Council of India Act, 
+1947 (38 of 1947) and registered as such with the relevant nursing council in 
+the State;
+*  * * * *
+(y) “psychiatrist” means a medical practitioner possessing a post-graduate 
+degree or diploma in psychiatry awarded by an university recognised by 
+the University Grants Commission established under the University Grants 
+Commission Act, 1956 (3 of 1956), or awarded or recognised by the National 
+Board of Examinations and included in the First Schedule to the Indian Medical 
+Council Act, 1956 (102 of 1956), or recognised by the Medical Council of 
+India, constituted under the Indian Medical Council Act, 1956, and includes, in 
+relation to any State, any medical officer who having regard to his knowledge 
+and experience in psychiatry, has been declared by the Government of that State 
+to be a psychiatrist for the purposes of this Act;
+*  * * * *
+
+Right to 
+confidentiality.
+8
+(zb) “State Authority” means the State Mental Health Authority 
+established under section 45.
+23. (2) All health professionals providing care or treatment to a person with 
+mental illness shall have a duty to keep all such information confidential which has 
+been obtained during care or treatment with the following exceptions, namely:—
+(a) release of information to the nominated representative to enable him to 
+fulfil his duties under this Act;
+(b) release of information to other mental health professionals and other 
+health professionals to enable them to provide care and treatment to the person 
+with mental illness;
+(c) release of information if it is necessary to protect any other person from 
+harm or violence;
+(d) only such information that is necessary to protect against the harm 
+identified shall be released;
+(e) release only such information as is necessary to prevent threat to life;
+(f) release of information upon an order by concerned Board or the Central 
+Authority or High Court or Supreme Court or any other statutory authority 
+competent to do so; and 
+(g) release of information in the interests of public safety and security.
+*  * * * *
+
+LOK SABHA
+a
+BILL
+to amend the Mental Healthcare Act, 2017
+(Shri G.M. Harish Balayogi, M.P.)
