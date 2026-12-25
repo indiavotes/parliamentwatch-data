@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7350,
-    "shards": 7350,
+    "records_with_text": 7480,
+    "shards": 7480,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 2137526,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7350,
-    "txt_files_removed": 0
+    "txt_files_removed": 130
   },
   "shard_stride": 250,
   "shards": [
@@ -164,6 +164,11 @@
       "file": "texts-1-2025-0008.json",
       "count": 1,
       "bytes": 8554
+    },
+    {
+      "file": "texts-1-2026-0008.json",
+      "count": 1,
+      "bytes": 12971
     },
     {
       "file": "texts-10-1955-0007.json",
@@ -324,6 +329,11 @@
       "file": "texts-10-2025-0008.json",
       "count": 1,
       "bytes": 31278
+    },
+    {
+      "file": "texts-10-2026-0008.json",
+      "count": 1,
+      "bytes": 48095
     },
     {
       "file": "texts-100-1952-0007.json",
@@ -749,6 +759,11 @@
       "file": "texts-102-2024-0008.json",
       "count": 1,
       "bytes": 8943
+    },
+    {
+      "file": "texts-102-2025-0008.json",
+      "count": 1,
+      "bytes": 11366
     },
     {
       "file": "texts-103-1957-0007.json",
@@ -1259,6 +1274,11 @@
       "file": "texts-106-2025-0008.json",
       "count": 1,
       "bytes": 12801
+    },
+    {
+      "file": "texts-106-2026-0008.json",
+      "count": 1,
+      "bytes": 13742
     },
     {
       "file": "texts-107-1958-0007.json",
@@ -2316,6 +2336,11 @@
       "bytes": 4021
     },
     {
+      "file": "texts-113-2026-0008.json",
+      "count": 1,
+      "bytes": 7622
+    },
+    {
       "file": "texts-114-1952-0007.json",
       "count": 1,
       "bytes": 12372
@@ -2519,6 +2544,16 @@
       "file": "texts-115-2023-0008.json",
       "count": 1,
       "bytes": 32975
+    },
+    {
+      "file": "texts-115-2025-0008.json",
+      "count": 1,
+      "bytes": 13181
+    },
+    {
+      "file": "texts-115-2026-0008.json",
+      "count": 1,
+      "bytes": 12107
     },
     {
       "file": "texts-116-1952-0007.json",
@@ -2744,6 +2779,11 @@
       "file": "texts-117-2022-0008.json",
       "count": 1,
       "bytes": 5035
+    },
+    {
+      "file": "texts-117-2026-0008.json",
+      "count": 1,
+      "bytes": 10113
     },
     {
       "file": "texts-118-1952-0007.json",
@@ -3146,6 +3186,11 @@
       "bytes": 8953
     },
     {
+      "file": "texts-12-2025-0008.json",
+      "count": 1,
+      "bytes": 4055
+    },
+    {
       "file": "texts-120-1962-0007.json",
       "count": 1,
       "bytes": 15775
@@ -3351,6 +3396,11 @@
       "bytes": 20500
     },
     {
+      "file": "texts-121-2026-0008.json",
+      "count": 1,
+      "bytes": 6356
+    },
+    {
       "file": "texts-122-1952-0007.json",
       "count": 1,
       "bytes": 6317
@@ -3449,6 +3499,11 @@
       "file": "texts-122-2023-0008.json",
       "count": 1,
       "bytes": 891586
+    },
+    {
+      "file": "texts-122-2026-0008.json",
+      "count": 1,
+      "bytes": 7493
     },
     {
       "file": "texts-123-1958-0007.json",
@@ -3554,6 +3609,11 @@
       "file": "texts-123-2025-0008.json",
       "count": 1,
       "bytes": 8130
+    },
+    {
+      "file": "texts-123-2026-0008.json",
+      "count": 1,
+      "bytes": 6010
     },
     {
       "file": "texts-124-1962-0007.json",
@@ -3996,6 +4056,16 @@
       "bytes": 8565
     },
     {
+      "file": "texts-127-2024-0008.json",
+      "count": 1,
+      "bytes": 7324
+    },
+    {
+      "file": "texts-127-2026-0008.json",
+      "count": 1,
+      "bytes": 6769
+    },
+    {
       "file": "texts-128-1952-0007.json",
       "count": 1,
       "bytes": 4351
@@ -4371,6 +4441,16 @@
       "bytes": 8682
     },
     {
+      "file": "texts-13-2025-0008.json",
+      "count": 1,
+      "bytes": 11483
+    },
+    {
+      "file": "texts-13-2026-0008.json",
+      "count": 1,
+      "bytes": 9212
+    },
+    {
       "file": "texts-130-1952-0007.json",
       "count": 1,
       "bytes": 47191
@@ -4474,6 +4554,16 @@
       "file": "texts-130-2022-0008.json",
       "count": 1,
       "bytes": 14527
+    },
+    {
+      "file": "texts-130-2024-0008.json",
+      "count": 1,
+      "bytes": 13285
+    },
+    {
+      "file": "texts-130-2026-0008.json",
+      "count": 1,
+      "bytes": 12429
     },
     {
       "file": "texts-131-1952-0007.json",
@@ -4591,6 +4681,11 @@
       "bytes": 8140
     },
     {
+      "file": "texts-131-2025-0008.json",
+      "count": 1,
+      "bytes": 17395
+    },
+    {
       "file": "texts-132-1952-0007.json",
       "count": 1,
       "bytes": 25834
@@ -4699,6 +4794,11 @@
       "file": "texts-132-2022-0008.json",
       "count": 1,
       "bytes": 4533
+    },
+    {
+      "file": "texts-132-2026-0008.json",
+      "count": 1,
+      "bytes": 11182
     },
     {
       "file": "texts-133-1952-0007.json",
@@ -4911,6 +5011,11 @@
       "bytes": 5929
     },
     {
+      "file": "texts-134-2026-0008.json",
+      "count": 1,
+      "bytes": 42016
+    },
+    {
       "file": "texts-135-1952-0007.json",
       "count": 1,
       "bytes": 24902
@@ -5009,6 +5114,11 @@
       "file": "texts-135-2022-0008.json",
       "count": 1,
       "bytes": 6115
+    },
+    {
+      "file": "texts-135-2026-0008.json",
+      "count": 1,
+      "bytes": 23938
     },
     {
       "file": "texts-136-1958-0007.json",
@@ -5111,6 +5221,11 @@
       "bytes": 7918
     },
     {
+      "file": "texts-136-2026-0008.json",
+      "count": 1,
+      "bytes": 11937
+    },
+    {
       "file": "texts-137-1958-0007.json",
       "count": 1,
       "bytes": 2530
@@ -5206,6 +5321,11 @@
       "bytes": 6489
     },
     {
+      "file": "texts-137-2026-0008.json",
+      "count": 1,
+      "bytes": 6344
+    },
+    {
       "file": "texts-138-1958-0007.json",
       "count": 1,
       "bytes": 55211
@@ -5294,6 +5414,11 @@
       "file": "texts-138-2022-0008.json",
       "count": 1,
       "bytes": 4872
+    },
+    {
+      "file": "texts-138-2026-0008.json",
+      "count": 1,
+      "bytes": 16363
     },
     {
       "file": "texts-139-1958-0007.json",
@@ -5596,6 +5721,11 @@
       "bytes": 7336
     },
     {
+      "file": "texts-14-2026-0008.json",
+      "count": 1,
+      "bytes": 10394
+    },
+    {
       "file": "texts-140-1981-0007.json",
       "count": 1,
       "bytes": 29774
@@ -5781,6 +5911,11 @@
       "bytes": 45691
     },
     {
+      "file": "texts-141-2025-0008.json",
+      "count": 1,
+      "bytes": 4293
+    },
+    {
       "file": "texts-142-1977-0007.json",
       "count": 1,
       "bytes": 5163
@@ -5949,6 +6084,11 @@
       "file": "texts-143-2025-0008.json",
       "count": 1,
       "bytes": 6025
+    },
+    {
+      "file": "texts-143-2026-0008.json",
+      "count": 1,
+      "bytes": 35533
     },
     {
       "file": "texts-144-1986-0007.json",
@@ -6301,6 +6441,16 @@
       "bytes": 6734
     },
     {
+      "file": "texts-148-2025-0008.json",
+      "count": 1,
+      "bytes": 3554
+    },
+    {
+      "file": "texts-148-2026-0008.json",
+      "count": 1,
+      "bytes": 10455
+    },
+    {
       "file": "texts-149-1977-0007.json",
       "count": 1,
       "bytes": 76918
@@ -6561,6 +6711,11 @@
       "bytes": 66276
     },
     {
+      "file": "texts-15-2026-0008.json",
+      "count": 1,
+      "bytes": 12421
+    },
+    {
       "file": "texts-150-1977-0007.json",
       "count": 1,
       "bytes": 73167
@@ -6761,9 +6916,19 @@
       "bytes": 3320
     },
     {
+      "file": "texts-152-2024-0008.json",
+      "count": 1,
+      "bytes": 9317
+    },
+    {
       "file": "texts-152-2025-0008.json",
       "count": 1,
       "bytes": 8769
+    },
+    {
+      "file": "texts-152-2026-0008.json",
+      "count": 1,
+      "bytes": 26798
     },
     {
       "file": "texts-153-1977-0007.json",
@@ -6899,6 +7064,11 @@
       "file": "texts-154-2022-0008.json",
       "count": 1,
       "bytes": 10481
+    },
+    {
+      "file": "texts-154-2024-0008.json",
+      "count": 1,
+      "bytes": 31628
     },
     {
       "file": "texts-154-2025-0008.json",
@@ -7144,6 +7314,11 @@
       "file": "texts-157-2025-0008.json",
       "count": 1,
       "bytes": 3854
+    },
+    {
+      "file": "texts-157-2026-0008.json",
+      "count": 1,
+      "bytes": 6589
     },
     {
       "file": "texts-158-1981-0007.json",
@@ -7476,6 +7651,11 @@
       "bytes": 9530
     },
     {
+      "file": "texts-16-2026-0008.json",
+      "count": 1,
+      "bytes": 7003
+    },
+    {
       "file": "texts-160-1978-0007.json",
       "count": 1,
       "bytes": 5087
@@ -7616,6 +7796,11 @@
       "bytes": 20676
     },
     {
+      "file": "texts-161-2026-0008.json",
+      "count": 1,
+      "bytes": 11887
+    },
+    {
       "file": "texts-162-1978-0007.json",
       "count": 1,
       "bytes": 39001
@@ -7674,6 +7859,11 @@
       "file": "texts-162-2022-0008.json",
       "count": 1,
       "bytes": 14574
+    },
+    {
+      "file": "texts-162-2024-0008.json",
+      "count": 1,
+      "bytes": 9012
     },
     {
       "file": "texts-163-1981-0007.json",
@@ -8071,6 +8261,16 @@
       "bytes": 42481
     },
     {
+      "file": "texts-169-2025-0008.json",
+      "count": 1,
+      "bytes": 3349
+    },
+    {
+      "file": "texts-169-2026-0008.json",
+      "count": 1,
+      "bytes": 26881
+    },
+    {
       "file": "texts-17-1953-0007.json",
       "count": 1,
       "bytes": 7330
@@ -8271,6 +8471,11 @@
       "bytes": 326816
     },
     {
+      "file": "texts-17-2026-0008.json",
+      "count": 1,
+      "bytes": 12778
+    },
+    {
       "file": "texts-170-1978-0007.json",
       "count": 1,
       "bytes": 4251
@@ -8314,6 +8519,16 @@
       "file": "texts-170-2022-0008.json",
       "count": 1,
       "bytes": 16286
+    },
+    {
+      "file": "texts-170-2024-0008.json",
+      "count": 1,
+      "bytes": 3601
+    },
+    {
+      "file": "texts-170-2025-0008.json",
+      "count": 1,
+      "bytes": 5730
     },
     {
       "file": "texts-170-2026-0008.json",
@@ -8366,6 +8581,16 @@
       "bytes": 3307
     },
     {
+      "file": "texts-171-2024-0008.json",
+      "count": 1,
+      "bytes": 5779
+    },
+    {
+      "file": "texts-171-2025-0008.json",
+      "count": 1,
+      "bytes": 9857
+    },
+    {
       "file": "texts-172-1978-0007.json",
       "count": 1,
       "bytes": 5267
@@ -8399,6 +8624,16 @@
       "file": "texts-172-2023-0008.json",
       "count": 1,
       "bytes": 3517
+    },
+    {
+      "file": "texts-172-2025-0008.json",
+      "count": 1,
+      "bytes": 6634
+    },
+    {
+      "file": "texts-172-2026-0008.json",
+      "count": 1,
+      "bytes": 20590
     },
     {
       "file": "texts-173-1971-0007.json",
@@ -8461,6 +8696,11 @@
       "bytes": 7685
     },
     {
+      "file": "texts-173-2025-0008.json",
+      "count": 1,
+      "bytes": 11927
+    },
+    {
       "file": "texts-174-2000-0008.json",
       "count": 1,
       "bytes": 5311
@@ -8501,6 +8741,21 @@
       "bytes": 804116
     },
     {
+      "file": "texts-174-2024-0008.json",
+      "count": 1,
+      "bytes": 12242
+    },
+    {
+      "file": "texts-174-2025-0008.json",
+      "count": 1,
+      "bytes": 8998
+    },
+    {
+      "file": "texts-174-2026-0008.json",
+      "count": 1,
+      "bytes": 5913
+    },
+    {
       "file": "texts-175-2014-0008.json",
       "count": 1,
       "bytes": 4967
@@ -8539,6 +8794,16 @@
       "file": "texts-175-2023-0008.json",
       "count": 1,
       "bytes": 166198
+    },
+    {
+      "file": "texts-175-2025-0008.json",
+      "count": 1,
+      "bytes": 4762
+    },
+    {
+      "file": "texts-175-2026-0008.json",
+      "count": 1,
+      "bytes": 2856
     },
     {
       "file": "texts-176-1992-0007.json",
@@ -8584,6 +8849,11 @@
       "file": "texts-176-2023-0008.json",
       "count": 1,
       "bytes": 2667
+    },
+    {
+      "file": "texts-176-2024-0008.json",
+      "count": 1,
+      "bytes": 9597
     },
     {
       "file": "texts-177-1992-0007.json",
@@ -8704,6 +8974,11 @@
       "file": "texts-179-2022-0008.json",
       "count": 1,
       "bytes": 11557
+    },
+    {
+      "file": "texts-179-2025-0008.json",
+      "count": 1,
+      "bytes": 10062
     },
     {
       "file": "texts-18-1954-0007.json",
@@ -8911,6 +9186,11 @@
       "bytes": 16247
     },
     {
+      "file": "texts-18-2026-0008.json",
+      "count": 1,
+      "bytes": 5279
+    },
+    {
       "file": "texts-180-2014-0008.json",
       "count": 1,
       "bytes": 15929
@@ -8949,6 +9229,11 @@
       "file": "texts-180-2024-0008.json",
       "count": 1,
       "bytes": 9751
+    },
+    {
+      "file": "texts-180-2025-0008.json",
+      "count": 1,
+      "bytes": 8543
     },
     {
       "file": "texts-181-1990-0007.json",
@@ -9151,6 +9436,11 @@
       "bytes": 2788
     },
     {
+      "file": "texts-184-2025-0008.json",
+      "count": 1,
+      "bytes": 51242
+    },
+    {
       "file": "texts-185-2000-0008.json",
       "count": 1,
       "bytes": 3256
@@ -9184,6 +9474,11 @@
       "file": "texts-185-2022-0008.json",
       "count": 1,
       "bytes": 64357
+    },
+    {
+      "file": "texts-185-2025-0008.json",
+      "count": 1,
+      "bytes": 8730
     },
     {
       "file": "texts-186-1980-0007.json",
@@ -9229,6 +9524,16 @@
       "file": "texts-186-2022-0008.json",
       "count": 1,
       "bytes": 5207
+    },
+    {
+      "file": "texts-186-2024-0008.json",
+      "count": 1,
+      "bytes": 9013
+    },
+    {
+      "file": "texts-186-2025-0008.json",
+      "count": 1,
+      "bytes": 28106
     },
     {
       "file": "texts-187-1980-0007.json",
@@ -9286,6 +9591,11 @@
       "bytes": 25039
     },
     {
+      "file": "texts-187-2025-0008.json",
+      "count": 1,
+      "bytes": 10072
+    },
+    {
       "file": "texts-188-1980-0007.json",
       "count": 1,
       "bytes": 30481
@@ -9331,6 +9641,11 @@
       "bytes": 35514
     },
     {
+      "file": "texts-188-2025-0008.json",
+      "count": 1,
+      "bytes": 16136
+    },
+    {
       "file": "texts-189-1980-0007.json",
       "count": 1,
       "bytes": 7835
@@ -9374,6 +9689,16 @@
       "file": "texts-189-2022-0008.json",
       "count": 1,
       "bytes": 10350
+    },
+    {
+      "file": "texts-189-2024-0008.json",
+      "count": 1,
+      "bytes": 2422
+    },
+    {
+      "file": "texts-189-2025-0008.json",
+      "count": 1,
+      "bytes": 15367
     },
     {
       "file": "texts-19-1953-0007.json",
@@ -9561,6 +9886,11 @@
       "bytes": 18103
     },
     {
+      "file": "texts-19-2026-0008.json",
+      "count": 1,
+      "bytes": 3914
+    },
+    {
       "file": "texts-190-1980-0007.json",
       "count": 1,
       "bytes": 55016
@@ -9611,6 +9941,16 @@
       "bytes": 9187
     },
     {
+      "file": "texts-190-2024-0008.json",
+      "count": 1,
+      "bytes": 36713
+    },
+    {
+      "file": "texts-190-2025-0008.json",
+      "count": 1,
+      "bytes": 2923
+    },
+    {
       "file": "texts-191-1980-0007.json",
       "count": 1,
       "bytes": 16036
@@ -9649,6 +9989,11 @@
       "file": "texts-191-2022-0008.json",
       "count": 1,
       "bytes": 3534
+    },
+    {
+      "file": "texts-191-2025-0008.json",
+      "count": 1,
+      "bytes": 13746
     },
     {
       "file": "texts-192-1980-0007.json",
@@ -9694,6 +10039,11 @@
       "file": "texts-192-2022-0008.json",
       "count": 1,
       "bytes": 4369
+    },
+    {
+      "file": "texts-192-2025-0008.json",
+      "count": 1,
+      "bytes": 6670
     },
     {
       "file": "texts-193-1980-0007.json",
@@ -9941,6 +10291,11 @@
       "bytes": 6206
     },
     {
+      "file": "texts-198-2025-0008.json",
+      "count": 1,
+      "bytes": 15245
+    },
+    {
       "file": "texts-199-1985-0007.json",
       "count": 1,
       "bytes": 7732
@@ -9984,6 +10339,11 @@
       "file": "texts-199-2024-0008.json",
       "count": 1,
       "bytes": 4797
+    },
+    {
+      "file": "texts-199-2025-0008.json",
+      "count": 1,
+      "bytes": 4839
     },
     {
       "file": "texts-2-1953-0007.json",
@@ -10129,6 +10489,11 @@
       "file": "texts-2-2025-0008.json",
       "count": 1,
       "bytes": 7945
+    },
+    {
+      "file": "texts-2-2026-0008.json",
+      "count": 1,
+      "bytes": 4573
     },
     {
       "file": "texts-20-1954-0007.json",
@@ -10344,6 +10709,11 @@
       "file": "texts-20-2025-0008.json",
       "count": 1,
       "bytes": 17287
+    },
+    {
+      "file": "texts-20-2026-0008.json",
+      "count": 1,
+      "bytes": 8118
     },
     {
       "file": "texts-200-1985-0007.json",
@@ -10606,6 +10976,11 @@
       "bytes": 3770
     },
     {
+      "file": "texts-205-2024-0008.json",
+      "count": 1,
+      "bytes": 9501
+    },
+    {
       "file": "texts-206-1980-0007.json",
       "count": 1,
       "bytes": 5997
@@ -10719,6 +11094,11 @@
       "file": "texts-208-2022-0008.json",
       "count": 1,
       "bytes": 28930
+    },
+    {
+      "file": "texts-208-2024-0008.json",
+      "count": 1,
+      "bytes": 5772
     },
     {
       "file": "texts-209-1985-0007.json",
@@ -10961,6 +11341,11 @@
       "bytes": 3053
     },
     {
+      "file": "texts-21-2026-0008.json",
+      "count": 1,
+      "bytes": 6320
+    },
+    {
       "file": "texts-210-1985-0007.json",
       "count": 1,
       "bytes": 42228
@@ -11034,6 +11419,11 @@
       "file": "texts-211-2022-0008.json",
       "count": 1,
       "bytes": 5515
+    },
+    {
+      "file": "texts-211-2024-0008.json",
+      "count": 1,
+      "bytes": 16244
     },
     {
       "file": "texts-212-1980-0007.json",
@@ -11154,6 +11544,11 @@
       "file": "texts-214-2022-0008.json",
       "count": 1,
       "bytes": 42295
+    },
+    {
+      "file": "texts-214-2024-0008.json",
+      "count": 1,
+      "bytes": 5136
     },
     {
       "file": "texts-215-1985-0007.json",
@@ -11586,6 +11981,11 @@
       "bytes": 3397
     },
     {
+      "file": "texts-220-2024-0008.json",
+      "count": 1,
+      "bytes": 7171
+    },
+    {
       "file": "texts-221-2015-0008.json",
       "count": 1,
       "bytes": 13154
@@ -12011,6 +12411,11 @@
       "bytes": 14723
     },
     {
+      "file": "texts-23-2026-0008.json",
+      "count": 1,
+      "bytes": 11926
+    },
+    {
       "file": "texts-230-2015-0008.json",
       "count": 1,
       "bytes": 2502
@@ -12196,6 +12601,11 @@
       "bytes": 12969
     },
     {
+      "file": "texts-235-2024-0008.json",
+      "count": 1,
+      "bytes": 11443
+    },
+    {
       "file": "texts-236-2015-0008.json",
       "count": 1,
       "bytes": 11104
@@ -12304,6 +12714,11 @@
       "file": "texts-239-2022-0008.json",
       "count": 1,
       "bytes": 21026
+    },
+    {
+      "file": "texts-239-2024-0008.json",
+      "count": 1,
+      "bytes": 2988
     },
     {
       "file": "texts-24-1953-0007.json",
@@ -12476,6 +12891,11 @@
       "bytes": 1930461
     },
     {
+      "file": "texts-24-2026-0008.json",
+      "count": 1,
+      "bytes": 7847
+    },
+    {
       "file": "texts-240-2015-0008.json",
       "count": 1,
       "bytes": 6162
@@ -12531,6 +12951,11 @@
       "bytes": 8319
     },
     {
+      "file": "texts-241-2024-0008.json",
+      "count": 1,
+      "bytes": 5681
+    },
+    {
       "file": "texts-242-2015-0008.json",
       "count": 1,
       "bytes": 3947
@@ -12549,6 +12974,11 @@
       "file": "texts-242-2018-0008.json",
       "count": 1,
       "bytes": 13860
+    },
+    {
+      "file": "texts-242-2024-0008.json",
+      "count": 1,
+      "bytes": 5907
     },
     {
       "file": "texts-243-2015-0008.json",
@@ -12731,6 +13161,11 @@
       "bytes": 9192
     },
     {
+      "file": "texts-248-2024-0008.json",
+      "count": 1,
+      "bytes": 47392
+    },
+    {
       "file": "texts-249-2015-0008.json",
       "count": 1,
       "bytes": 2415
@@ -12754,6 +13189,11 @@
       "file": "texts-249-2019-0008.json",
       "count": 1,
       "bytes": 49019
+    },
+    {
+      "file": "texts-249-2024-0008.json",
+      "count": 1,
+      "bytes": 20877
     },
     {
       "file": "texts-25-1953-0007.json",
@@ -12931,6 +13371,11 @@
       "bytes": 18896
     },
     {
+      "file": "texts-25-2025-0008.json",
+      "count": 1,
+      "bytes": 11733
+    },
+    {
       "file": "texts-250-2015-0008.json",
       "count": 1,
       "bytes": 27143
@@ -13104,6 +13549,11 @@
       "file": "texts-255-2022-0008.json",
       "count": 1,
       "bytes": 8274
+    },
+    {
+      "file": "texts-255-2024-0008.json",
+      "count": 1,
+      "bytes": 228583
     },
     {
       "file": "texts-256-2015-0008.json",
@@ -13551,6 +14001,11 @@
       "bytes": 2789
     },
     {
+      "file": "texts-264-2024-0008.json",
+      "count": 1,
+      "bytes": 16801
+    },
+    {
       "file": "texts-265-2015-0008.json",
       "count": 1,
       "bytes": 2244
@@ -13879,6 +14334,11 @@
       "file": "texts-27-2025-0008.json",
       "count": 1,
       "bytes": 6776
+    },
+    {
+      "file": "texts-27-2026-0008.json",
+      "count": 1,
+      "bytes": 15783
     },
     {
       "file": "texts-270-2015-0008.json",
@@ -14679,6 +15139,11 @@
       "file": "texts-29-2025-0008.json",
       "count": 1,
       "bytes": 6234
+    },
+    {
+      "file": "texts-29-2026-0008.json",
+      "count": 1,
+      "bytes": 9709
     },
     {
       "file": "texts-290-2015-0008.json",
@@ -16441,6 +16906,11 @@
       "bytes": 2667
     },
     {
+      "file": "texts-34-2026-0008.json",
+      "count": 1,
+      "bytes": 9406
+    },
+    {
       "file": "texts-340-2015-0008.json",
       "count": 1,
       "bytes": 11060
@@ -17651,6 +18121,11 @@
       "bytes": 5778
     },
     {
+      "file": "texts-39-2026-0008.json",
+      "count": 1,
+      "bytes": 5727
+    },
+    {
       "file": "texts-4-1953-0007.json",
       "count": 1,
       "bytes": 6769
@@ -17829,6 +18304,11 @@
       "file": "texts-4-2023-0008.json",
       "count": 1,
       "bytes": 6342
+    },
+    {
+      "file": "texts-4-2026-0008.json",
+      "count": 1,
+      "bytes": 16169
     },
     {
       "file": "texts-40-1952-0007.json",
@@ -18149,6 +18629,11 @@
       "file": "texts-41-2024-0008.json",
       "count": 1,
       "bytes": 11030
+    },
+    {
+      "file": "texts-41-2026-0008.json",
+      "count": 1,
+      "bytes": 8214
     },
     {
       "file": "texts-42-1952-0007.json",
@@ -18686,6 +19171,16 @@
       "bytes": 7794
     },
     {
+      "file": "texts-44-2025-0008.json",
+      "count": 1,
+      "bytes": 19120
+    },
+    {
+      "file": "texts-44-2026-0008.json",
+      "count": 1,
+      "bytes": 13584
+    },
+    {
       "file": "texts-45-1954-0007.json",
       "count": 1,
       "bytes": 29651
@@ -18866,6 +19361,11 @@
       "bytes": 8158
     },
     {
+      "file": "texts-45-2025-0008.json",
+      "count": 1,
+      "bytes": 9555
+    },
+    {
       "file": "texts-46-1954-0007.json",
       "count": 1,
       "bytes": 3929
@@ -19039,6 +19539,11 @@
       "file": "texts-46-2025-0008.json",
       "count": 1,
       "bytes": 5496
+    },
+    {
+      "file": "texts-46-2026-0008.json",
+      "count": 1,
+      "bytes": 35178
     },
     {
       "file": "texts-47-1953-0007.json",
@@ -19641,6 +20146,11 @@
       "bytes": 8563
     },
     {
+      "file": "texts-49-2026-0008.json",
+      "count": 1,
+      "bytes": 60744
+    },
+    {
       "file": "texts-5-1953-0007.json",
       "count": 1,
       "bytes": 5368
@@ -19799,6 +20309,11 @@
       "file": "texts-5-2022-0008.json",
       "count": 1,
       "bytes": 912
+    },
+    {
+      "file": "texts-5-2026-0008.json",
+      "count": 1,
+      "bytes": 9164
     },
     {
       "file": "texts-50-1952-0007.json",
@@ -19964,6 +20479,11 @@
       "file": "texts-50-2024-0008.json",
       "count": 1,
       "bytes": 8354
+    },
+    {
+      "file": "texts-50-2026-0008.json",
+      "count": 1,
+      "bytes": 17517
     },
     {
       "file": "texts-51-1955-0007.json",
@@ -20561,6 +21081,11 @@
       "bytes": 9913
     },
     {
+      "file": "texts-53-2026-0008.json",
+      "count": 1,
+      "bytes": 8167
+    },
+    {
       "file": "texts-54-1952-0007.json",
       "count": 1,
       "bytes": 4696
@@ -20936,6 +21461,11 @@
       "bytes": 324197
     },
     {
+      "file": "texts-55-2026-0008.json",
+      "count": 1,
+      "bytes": 8424
+    },
+    {
       "file": "texts-56-1953-0007.json",
       "count": 1,
       "bytes": 4656
@@ -21104,6 +21634,11 @@
       "file": "texts-56-2024-0008.json",
       "count": 1,
       "bytes": 2267
+    },
+    {
+      "file": "texts-56-2025-0008.json",
+      "count": 1,
+      "bytes": 21354
     },
     {
       "file": "texts-57-1952-0007.json",
@@ -21299,6 +21834,11 @@
       "file": "texts-57-2022-0008.json",
       "count": 1,
       "bytes": 192
+    },
+    {
+      "file": "texts-57-2025-0008.json",
+      "count": 1,
+      "bytes": 12191
     },
     {
       "file": "texts-58-1952-0007.json",
@@ -21686,6 +22226,11 @@
       "bytes": 9962
     },
     {
+      "file": "texts-59-2026-0008.json",
+      "count": 1,
+      "bytes": 31108
+    },
+    {
       "file": "texts-6-1954-0007.json",
       "count": 1,
       "bytes": 4160
@@ -21824,6 +22369,11 @@
       "file": "texts-6-2022-0008.json",
       "count": 1,
       "bytes": 8452
+    },
+    {
+      "file": "texts-6-2026-0008.json",
+      "count": 1,
+      "bytes": 11551
     },
     {
       "file": "texts-60-1954-0007.json",
@@ -22041,6 +22591,11 @@
       "bytes": 11830
     },
     {
+      "file": "texts-60-2026-0008.json",
+      "count": 1,
+      "bytes": 49490
+    },
+    {
       "file": "texts-61-1954-0007.json",
       "count": 1,
       "bytes": 3547
@@ -22229,6 +22784,11 @@
       "file": "texts-61-2024-0008.json",
       "count": 1,
       "bytes": 6192
+    },
+    {
+      "file": "texts-61-2025-0008.json",
+      "count": 1,
+      "bytes": 17557
     },
     {
       "file": "texts-62-1953-0007.json",
@@ -22626,6 +23186,11 @@
       "bytes": 15062
     },
     {
+      "file": "texts-63-2026-0008.json",
+      "count": 1,
+      "bytes": 19651
+    },
+    {
       "file": "texts-64-1953-0007.json",
       "count": 1,
       "bytes": 6165
@@ -22996,6 +23561,11 @@
       "bytes": 99408
     },
     {
+      "file": "texts-65-2026-0008.json",
+      "count": 1,
+      "bytes": 54612
+    },
+    {
       "file": "texts-66-1953-0007.json",
       "count": 1,
       "bytes": 8028
@@ -23176,6 +23746,11 @@
       "bytes": 6829
     },
     {
+      "file": "texts-66-2026-0008.json",
+      "count": 1,
+      "bytes": 26351
+    },
+    {
       "file": "texts-67-1953-0007.json",
       "count": 1,
       "bytes": 3580
@@ -23344,6 +23919,11 @@
       "file": "texts-67-2024-0008.json",
       "count": 1,
       "bytes": 11753
+    },
+    {
+      "file": "texts-67-2026-0008.json",
+      "count": 1,
+      "bytes": 60631
     },
     {
       "file": "texts-68-1953-0007.json",
@@ -23519,6 +24099,11 @@
       "file": "texts-68-2025-0008.json",
       "count": 1,
       "bytes": 7118
+    },
+    {
+      "file": "texts-68-2026-0008.json",
+      "count": 1,
+      "bytes": 40684
     },
     {
       "file": "texts-69-1956-0007.json",
@@ -23886,6 +24471,11 @@
       "bytes": 6748
     },
     {
+      "file": "texts-7-2025-0008.json",
+      "count": 1,
+      "bytes": 7991
+    },
+    {
       "file": "texts-70-1953-0007.json",
       "count": 1,
       "bytes": 11107
@@ -24089,6 +24679,11 @@
       "file": "texts-70-2024-0008.json",
       "count": 1,
       "bytes": 9991
+    },
+    {
+      "file": "texts-70-2026-0008.json",
+      "count": 1,
+      "bytes": 118825
     },
     {
       "file": "texts-71-1952-0007.json",
@@ -24811,6 +25406,11 @@
       "bytes": 56390
     },
     {
+      "file": "texts-74-2025-0008.json",
+      "count": 1,
+      "bytes": 11304
+    },
+    {
       "file": "texts-75-1955-0007.json",
       "count": 1,
       "bytes": 4063
@@ -25331,6 +25931,11 @@
       "bytes": 31297
     },
     {
+      "file": "texts-77-2026-0008.json",
+      "count": 1,
+      "bytes": 8744
+    },
+    {
       "file": "texts-78-1956-0007.json",
       "count": 1,
       "bytes": 13769
@@ -25499,6 +26104,11 @@
       "file": "texts-78-2025-0008.json",
       "count": 1,
       "bytes": 14300
+    },
+    {
+      "file": "texts-78-2026-0008.json",
+      "count": 1,
+      "bytes": 11445
     },
     {
       "file": "texts-79-1956-0007.json",
@@ -26696,6 +27306,11 @@
       "bytes": 11064
     },
     {
+      "file": "texts-84-2025-0008.json",
+      "count": 1,
+      "bytes": 7481
+    },
+    {
       "file": "texts-85-1952-0007.json",
       "count": 1,
       "bytes": 61658
@@ -27186,6 +27801,11 @@
       "bytes": 11643
     },
     {
+      "file": "texts-87-2025-0008.json",
+      "count": 1,
+      "bytes": 10818
+    },
+    {
       "file": "texts-88-1952-0007.json",
       "count": 1,
       "bytes": 4591
@@ -27526,6 +28146,11 @@
       "bytes": 25635
     },
     {
+      "file": "texts-89-2026-0008.json",
+      "count": 1,
+      "bytes": 10227
+    },
+    {
       "file": "texts-9-1954-0007.json",
       "count": 1,
       "bytes": 25301
@@ -27694,6 +28319,11 @@
       "file": "texts-9-2023-0008.json",
       "count": 1,
       "bytes": 6826
+    },
+    {
+      "file": "texts-9-2026-0008.json",
+      "count": 1,
+      "bytes": 6757
     },
     {
       "file": "texts-90-1952-0007.json",
@@ -28011,6 +28641,11 @@
       "bytes": 5907
     },
     {
+      "file": "texts-91-2025-0008.json",
+      "count": 1,
+      "bytes": 5576
+    },
+    {
       "file": "texts-92-1952-0007.json",
       "count": 1,
       "bytes": 133843
@@ -28311,6 +28946,11 @@
       "bytes": 13701
     },
     {
+      "file": "texts-93-2025-0008.json",
+      "count": 1,
+      "bytes": 8964
+    },
+    {
       "file": "texts-94-1952-0007.json",
       "count": 1,
       "bytes": 11455
@@ -28459,6 +29099,11 @@
       "file": "texts-94-2025-0008.json",
       "count": 1,
       "bytes": 8016
+    },
+    {
+      "file": "texts-94-2026-0008.json",
+      "count": 1,
+      "bytes": 13757
     },
     {
       "file": "texts-95-1957-0007.json",
@@ -28709,6 +29354,11 @@
       "file": "texts-96-2025-0008.json",
       "count": 1,
       "bytes": 14138
+    },
+    {
+      "file": "texts-96-2026-0008.json",
+      "count": 1,
+      "bytes": 19170
     },
     {
       "file": "texts-97-1952-0007.json",

@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-24T16:30:09Z",
+  "scraped_at": "2026-12-25T01:28:28Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
-    "bills": 9950,
-    "with_intro_pdf": 7497,
-    "with_canonical_pdf": 7526,
-    "with_text": 7350,
+    "bills": 10093,
+    "with_intro_pdf": 7627,
+    "with_canonical_pdf": 7656,
+    "with_text": 7480,
     "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -15,14 +15,14 @@
     "Lapsed": 4617,
     "Assented": 3401,
     "Pending": 702,
-    "(null)": 406,
+    "(null)": 549,
     "Withdrawn": 365,
     "Removed": 226,
     "Passed": 180,
     "Negatived": 53
   },
   "by_type": {
-    "Private Member": 5507,
+    "Private Member": 5650,
     "Government": 4442,
     "(null)": 1
   },
@@ -285,6 +285,9 @@
     },
     "102_2024_L": {
       "bundled": true
+    },
+    "102_2025_L": {
+      "url": "text/102_2025_L.txt"
     },
     "103_1957_L": {
       "bundled": true
@@ -591,6 +594,9 @@
     },
     "106_2025_L": {
       "bundled": true
+    },
+    "106_2026_L": {
+      "url": "text/106_2026_L.txt"
     },
     "107_1958_L": {
       "bundled": true
@@ -928,6 +934,9 @@
     "10_2025_L": {
       "bundled": true
     },
+    "10_2026_L": {
+      "url": "text/10_2026_L.txt"
+    },
     "110_1952_L": {
       "bundled": true
     },
@@ -1225,6 +1234,9 @@
     "113_2025_L": {
       "bundled": true
     },
+    "113_2026_L": {
+      "url": "text/113_2026_L.txt"
+    },
     "114_1952_L": {
       "bundled": true
     },
@@ -1347,6 +1359,12 @@
     },
     "115_2023_L": {
       "bundled": true
+    },
+    "115_2025_L": {
+      "url": "text/115_2025_L.txt"
+    },
+    "115_2026_L": {
+      "url": "text/115_2026_L.txt"
     },
     "116_1952_L": {
       "bundled": true
@@ -1482,6 +1500,9 @@
     },
     "117_2022_L": {
       "bundled": true
+    },
+    "117_2026_L": {
+      "url": "text/117_2026_L.txt"
     },
     "118_1952_L": {
       "bundled": true
@@ -1843,6 +1864,9 @@
     "121_2024_L": {
       "bundled": true
     },
+    "121_2026_L": {
+      "url": "text/121_2026_L.txt"
+    },
     "122_1952_L": {
       "bundled": true
     },
@@ -1902,6 +1926,9 @@
     },
     "122_2023_L": {
       "bundled": true
+    },
+    "122_2026_L": {
+      "url": "text/122_2026_L.txt"
     },
     "123_1958_L": {
       "bundled": true
@@ -1965,6 +1992,9 @@
     },
     "123_2025_L": {
       "bundled": true
+    },
+    "123_2026_L": {
+      "url": "text/123_2026_L.txt"
     },
     "124_1962_L": {
       "bundled": true
@@ -2230,6 +2260,12 @@
     "127_2022_L": {
       "bundled": true
     },
+    "127_2024_L": {
+      "url": "text/127_2024_L.txt"
+    },
+    "127_2026_L": {
+      "url": "text/127_2026_L.txt"
+    },
     "128_1952_L": {
       "bundled": true
     },
@@ -2461,6 +2497,9 @@
     "12_2023_L": {
       "bundled": true
     },
+    "12_2025_L": {
+      "url": "text/12_2025_L.txt"
+    },
     "130_1952_L": {
       "bundled": true
     },
@@ -2523,6 +2562,12 @@
     },
     "130_2022_L": {
       "bundled": true
+    },
+    "130_2024_L": {
+      "url": "text/130_2024_L.txt"
+    },
+    "130_2026_L": {
+      "url": "text/130_2026_L.txt"
     },
     "131_1952_L": {
       "bundled": true
@@ -2593,6 +2638,9 @@
     "131_2022_L": {
       "bundled": true
     },
+    "131_2025_L": {
+      "url": "text/131_2025_L.txt"
+    },
     "132_1952_L": {
       "bundled": true
     },
@@ -2658,6 +2706,9 @@
     },
     "132_2022_L": {
       "bundled": true
+    },
+    "132_2026_L": {
+      "url": "text/132_2026_L.txt"
     },
     "133_1952_L": {
       "bundled": true
@@ -2785,6 +2836,9 @@
     "134_2024_L": {
       "bundled": true
     },
+    "134_2026_L": {
+      "url": "text/134_2026_L.txt"
+    },
     "135_1952_L": {
       "bundled": true
     },
@@ -2844,6 +2898,9 @@
     },
     "135_2022_L": {
       "bundled": true
+    },
+    "135_2026_L": {
+      "url": "text/135_2026_L.txt"
     },
     "136_1958_L": {
       "bundled": true
@@ -2905,6 +2962,9 @@
     "136_2025_L": {
       "bundled": true
     },
+    "136_2026_L": {
+      "url": "text/136_2026_L.txt"
+    },
     "137_1958_L": {
       "bundled": true
     },
@@ -2962,6 +3022,9 @@
     "137_2024_L": {
       "bundled": true
     },
+    "137_2026_L": {
+      "url": "text/137_2026_L.txt"
+    },
     "138_1958_L": {
       "bundled": true
     },
@@ -3015,6 +3078,9 @@
     },
     "138_2022_L": {
       "bundled": true
+    },
+    "138_2026_L": {
+      "url": "text/138_2026_L.txt"
     },
     "139_1958_L": {
       "bundled": true
@@ -3166,6 +3232,12 @@
     "13_2023_L": {
       "bundled": true
     },
+    "13_2025_L": {
+      "url": "text/13_2025_L.txt"
+    },
+    "13_2026_L": {
+      "url": "text/13_2026_L.txt"
+    },
     "140_1981_L": {
       "bundled": true
     },
@@ -3277,6 +3349,9 @@
     "141_2024_L": {
       "bundled": true
     },
+    "141_2025_L": {
+      "url": "text/141_2025_L.txt"
+    },
     "142_1977_L": {
       "bundled": true
     },
@@ -3378,6 +3453,9 @@
     },
     "143_2025_L": {
       "bundled": true
+    },
+    "143_2026_L": {
+      "url": "text/143_2026_L.txt"
     },
     "144_1986_L": {
       "bundled": true
@@ -3589,6 +3667,12 @@
     "148_2024_L": {
       "bundled": true
     },
+    "148_2025_L": {
+      "url": "text/148_2025_L.txt"
+    },
+    "148_2026_L": {
+      "url": "text/148_2026_L.txt"
+    },
     "149_1977_L": {
       "bundled": true
     },
@@ -3754,6 +3838,9 @@
     "14_2025_L": {
       "bundled": true
     },
+    "14_2026_L": {
+      "url": "text/14_2026_L.txt"
+    },
     "150_1977_L": {
       "bundled": true
     },
@@ -3874,8 +3961,14 @@
     "152_2022_L": {
       "bundled": true
     },
+    "152_2024_L": {
+      "url": "text/152_2024_L.txt"
+    },
     "152_2025_L": {
       "bundled": true
+    },
+    "152_2026_L": {
+      "url": "text/152_2026_L.txt"
     },
     "153_1977_L": {
       "bundled": true
@@ -3957,6 +4050,9 @@
     },
     "154_2022_L": {
       "bundled": true
+    },
+    "154_2024_L": {
+      "url": "text/154_2024_L.txt"
     },
     "154_2025_L": {
       "bundled": true
@@ -4104,6 +4200,9 @@
     },
     "157_2025_L": {
       "bundled": true
+    },
+    "157_2026_L": {
+      "url": "text/157_2026_L.txt"
     },
     "158_1981_L": {
       "bundled": true
@@ -4321,6 +4420,9 @@
     "15_2025_L": {
       "bundled": true
     },
+    "15_2026_L": {
+      "url": "text/15_2026_L.txt"
+    },
     "160_1978_L": {
       "bundled": true
     },
@@ -4405,6 +4507,9 @@
     "161_2024_L": {
       "bundled": true
     },
+    "161_2026_L": {
+      "url": "text/161_2026_L.txt"
+    },
     "162_1978_L": {
       "bundled": true
     },
@@ -4440,6 +4545,9 @@
     },
     "162_2022_L": {
       "bundled": true
+    },
+    "162_2024_L": {
+      "url": "text/162_2024_L.txt"
     },
     "163_1981_L": {
       "bundled": true
@@ -4678,6 +4786,12 @@
     "169_2022_L": {
       "bundled": true
     },
+    "169_2025_L": {
+      "url": "text/169_2025_L.txt"
+    },
+    "169_2026_L": {
+      "url": "text/169_2026_L.txt"
+    },
     "16_1953_L": {
       "bundled": true
     },
@@ -4774,6 +4888,9 @@
     "16_2025_L": {
       "bundled": true
     },
+    "16_2026_L": {
+      "url": "text/16_2026_L.txt"
+    },
     "170_1978_L": {
       "bundled": true
     },
@@ -4800,6 +4917,12 @@
     },
     "170_2022_L": {
       "bundled": true
+    },
+    "170_2024_L": {
+      "url": "text/170_2024_L.txt"
+    },
+    "170_2025_L": {
+      "url": "text/170_2025_L.txt"
     },
     "170_2026_L": {
       "bundled": true
@@ -4831,6 +4954,12 @@
     "171_2023_L": {
       "bundled": true
     },
+    "171_2024_L": {
+      "url": "text/171_2024_L.txt"
+    },
+    "171_2025_L": {
+      "url": "text/171_2025_L.txt"
+    },
     "172_1978_L": {
       "bundled": true
     },
@@ -4851,6 +4980,12 @@
     },
     "172_2023_L": {
       "bundled": true
+    },
+    "172_2025_L": {
+      "url": "text/172_2025_L.txt"
+    },
+    "172_2026_L": {
+      "url": "text/172_2026_L.txt"
     },
     "173_1971_L": {
       "bundled": true
@@ -4888,6 +5023,9 @@
     "173_2024_L": {
       "bundled": true
     },
+    "173_2025_L": {
+      "url": "text/173_2025_L.txt"
+    },
     "174_2000_L": {
       "bundled": true
     },
@@ -4912,6 +5050,15 @@
     "174_2023_L": {
       "bundled": true
     },
+    "174_2024_L": {
+      "url": "text/174_2024_L.txt"
+    },
+    "174_2025_L": {
+      "url": "text/174_2025_L.txt"
+    },
+    "174_2026_L": {
+      "url": "text/174_2026_L.txt"
+    },
     "175_2014_L": {
       "bundled": true
     },
@@ -4935,6 +5082,12 @@
     },
     "175_2023_L": {
       "bundled": true
+    },
+    "175_2025_L": {
+      "url": "text/175_2025_L.txt"
+    },
+    "175_2026_L": {
+      "url": "text/175_2026_L.txt"
     },
     "176_1992_L": {
       "bundled": true
@@ -4962,6 +5115,9 @@
     },
     "176_2023_L": {
       "bundled": true
+    },
+    "176_2024_L": {
+      "url": "text/176_2024_L.txt"
     },
     "177_1992_L": {
       "bundled": true
@@ -5034,6 +5190,9 @@
     },
     "179_2022_L": {
       "bundled": true
+    },
+    "179_2025_L": {
+      "url": "text/179_2025_L.txt"
     },
     "17_1953_L": {
       "bundled": true
@@ -5155,6 +5314,9 @@
     "17_2023_L": {
       "bundled": true
     },
+    "17_2026_L": {
+      "url": "text/17_2026_L.txt"
+    },
     "180_2014_L": {
       "bundled": true
     },
@@ -5178,6 +5340,9 @@
     },
     "180_2024_L": {
       "bundled": true
+    },
+    "180_2025_L": {
+      "url": "text/180_2025_L.txt"
     },
     "181_1990_L": {
       "bundled": true
@@ -5299,6 +5464,9 @@
     "184_2022_L": {
       "bundled": true
     },
+    "184_2025_L": {
+      "url": "text/184_2025_L.txt"
+    },
     "185_2000_L": {
       "bundled": true
     },
@@ -5319,6 +5487,9 @@
     },
     "185_2022_L": {
       "bundled": true
+    },
+    "185_2025_L": {
+      "url": "text/185_2025_L.txt"
     },
     "186_1980_L": {
       "bundled": true
@@ -5346,6 +5517,12 @@
     },
     "186_2022_L": {
       "bundled": true
+    },
+    "186_2024_L": {
+      "url": "text/186_2024_L.txt"
+    },
+    "186_2025_L": {
+      "url": "text/186_2025_L.txt"
     },
     "187_1980_L": {
       "bundled": true
@@ -5380,6 +5557,9 @@
     "187_2024_L": {
       "bundled": true
     },
+    "187_2025_L": {
+      "url": "text/187_2025_L.txt"
+    },
     "188_1980_L": {
       "bundled": true
     },
@@ -5407,6 +5587,9 @@
     "188_2024_L": {
       "bundled": true
     },
+    "188_2025_L": {
+      "url": "text/188_2025_L.txt"
+    },
     "189_1980_L": {
       "bundled": true
     },
@@ -5433,6 +5616,12 @@
     },
     "189_2022_L": {
       "bundled": true
+    },
+    "189_2024_L": {
+      "url": "text/189_2024_L.txt"
+    },
+    "189_2025_L": {
+      "url": "text/189_2025_L.txt"
     },
     "18_1954_L": {
       "bundled": true
@@ -5557,6 +5746,9 @@
     "18_2024_L": {
       "bundled": true
     },
+    "18_2026_L": {
+      "url": "text/18_2026_L.txt"
+    },
     "190_1980_L": {
       "bundled": true
     },
@@ -5587,6 +5779,12 @@
     "190_2022_L": {
       "bundled": true
     },
+    "190_2024_L": {
+      "url": "text/190_2024_L.txt"
+    },
+    "190_2025_L": {
+      "url": "text/190_2025_L.txt"
+    },
     "191_1980_L": {
       "bundled": true
     },
@@ -5610,6 +5808,9 @@
     },
     "191_2022_L": {
       "bundled": true
+    },
+    "191_2025_L": {
+      "url": "text/191_2025_L.txt"
     },
     "192_1980_L": {
       "bundled": true
@@ -5637,6 +5838,9 @@
     },
     "192_2022_L": {
       "bundled": true
+    },
+    "192_2025_L": {
+      "url": "text/192_2025_L.txt"
     },
     "193_1980_L": {
       "bundled": true
@@ -5785,6 +5989,9 @@
     "198_2022_L": {
       "bundled": true
     },
+    "198_2025_L": {
+      "url": "text/198_2025_L.txt"
+    },
     "199_1985_L": {
       "bundled": true
     },
@@ -5811,6 +6018,9 @@
     },
     "199_2024_L": {
       "bundled": true
+    },
+    "199_2025_L": {
+      "url": "text/199_2025_L.txt"
     },
     "19_1953_L": {
       "bundled": true
@@ -5923,6 +6133,9 @@
     "19_2024_L": {
       "bundled": true
     },
+    "19_2026_L": {
+      "url": "text/19_2026_L.txt"
+    },
     "1_1957_L": {
       "bundled": true
     },
@@ -6012,6 +6225,9 @@
     },
     "1_2025_L": {
       "bundled": true
+    },
+    "1_2026_L": {
+      "url": "text/1_2026_L.txt"
     },
     "200_1985_L": {
       "bundled": true
@@ -6169,6 +6385,9 @@
     "205_2022_L": {
       "bundled": true
     },
+    "205_2024_L": {
+      "url": "text/205_2024_L.txt"
+    },
     "206_1980_L": {
       "bundled": true
     },
@@ -6237,6 +6456,9 @@
     },
     "208_2022_L": {
       "bundled": true
+    },
+    "208_2024_L": {
+      "url": "text/208_2024_L.txt"
     },
     "209_1985_L": {
       "bundled": true
@@ -6394,6 +6616,9 @@
     "20_2025_L": {
       "bundled": true
     },
+    "20_2026_L": {
+      "url": "text/20_2026_L.txt"
+    },
     "210_1985_L": {
       "bundled": true
     },
@@ -6438,6 +6663,9 @@
     },
     "211_2022_L": {
       "bundled": true
+    },
+    "211_2024_L": {
+      "url": "text/211_2024_L.txt"
     },
     "212_1980_L": {
       "bundled": true
@@ -6510,6 +6738,9 @@
     },
     "214_2022_L": {
       "bundled": true
+    },
+    "214_2024_L": {
+      "url": "text/214_2024_L.txt"
     },
     "215_1985_L": {
       "bundled": true
@@ -6742,6 +6973,9 @@
     "21_2024_L": {
       "bundled": true
     },
+    "21_2026_L": {
+      "url": "text/21_2026_L.txt"
+    },
     "220_2015_L": {
       "bundled": true
     },
@@ -6759,6 +6993,9 @@
     },
     "220_2022_L": {
       "bundled": true
+    },
+    "220_2024_L": {
+      "url": "text/220_2024_L.txt"
     },
     "221_2015_L": {
       "bundled": true
@@ -7141,6 +7378,9 @@
     "235_2022_L": {
       "bundled": true
     },
+    "235_2024_L": {
+      "url": "text/235_2024_L.txt"
+    },
     "236_2015_L": {
       "bundled": true
     },
@@ -7206,6 +7446,9 @@
     },
     "239_2022_L": {
       "bundled": true
+    },
+    "239_2024_L": {
+      "url": "text/239_2024_L.txt"
     },
     "23_1953_L": {
       "bundled": true
@@ -7318,6 +7561,9 @@
     "23_2025_L": {
       "bundled": true
     },
+    "23_2026_L": {
+      "url": "text/23_2026_L.txt"
+    },
     "240_2015_L": {
       "bundled": true
     },
@@ -7351,6 +7597,9 @@
     "241_2022_L": {
       "bundled": true
     },
+    "241_2024_L": {
+      "url": "text/241_2024_L.txt"
+    },
     "242_2015_L": {
       "bundled": true
     },
@@ -7362,6 +7611,9 @@
     },
     "242_2018_L": {
       "bundled": true
+    },
+    "242_2024_L": {
+      "url": "text/242_2024_L.txt"
     },
     "243_2015_L": {
       "bundled": true
@@ -7471,6 +7723,9 @@
     "248_2022_L": {
       "bundled": true
     },
+    "248_2024_L": {
+      "url": "text/248_2024_L.txt"
+    },
     "249_2015_L": {
       "bundled": true
     },
@@ -7485,6 +7740,9 @@
     },
     "249_2019_L": {
       "bundled": true
+    },
+    "249_2024_L": {
+      "url": "text/249_2024_L.txt"
     },
     "24_1953_L": {
       "bundled": true
@@ -7587,6 +7845,9 @@
     },
     "24_2025_L": {
       "bundled": true
+    },
+    "24_2026_L": {
+      "url": "text/24_2026_L.txt"
     },
     "250_2015_L": {
       "bundled": true
@@ -7692,6 +7953,9 @@
     },
     "255_2022_L": {
       "bundled": true
+    },
+    "255_2024_L": {
+      "url": "text/255_2024_L.txt"
     },
     "256_2015_L": {
       "bundled": true
@@ -7873,6 +8137,9 @@
     "25_2024_L": {
       "bundled": true
     },
+    "25_2025_L": {
+      "url": "text/25_2025_L.txt"
+    },
     "260_2015_L": {
       "bundled": true
     },
@@ -7953,6 +8220,9 @@
     },
     "264_2022_L": {
       "bundled": true
+    },
+    "264_2024_L": {
+      "url": "text/264_2024_L.txt"
     },
     "265_2015_L": {
       "bundled": true
@@ -8416,6 +8686,9 @@
     "27_2025_L": {
       "bundled": true
     },
+    "27_2026_L": {
+      "url": "text/27_2026_L.txt"
+    },
     "280_2015_L": {
       "bundled": true
     },
@@ -8851,6 +9124,9 @@
     "29_2025_L": {
       "bundled": true
     },
+    "29_2026_L": {
+      "url": "text/29_2026_L.txt"
+    },
     "2_1953_L": {
       "bundled": true
     },
@@ -8937,6 +9213,9 @@
     },
     "2_2025_L": {
       "bundled": true
+    },
+    "2_2026_L": {
+      "url": "text/2_2026_L.txt"
     },
     "300_2015_L": {
       "bundled": true
@@ -9835,6 +10114,9 @@
     "34_2025_L": {
       "bundled": true
     },
+    "34_2026_L": {
+      "url": "text/34_2026_L.txt"
+    },
     "350_2019_L": {
       "bundled": true
     },
@@ -10504,6 +10786,9 @@
     "39_2025_L": {
       "bundled": true
     },
+    "39_2026_L": {
+      "url": "text/39_2026_L.txt"
+    },
     "3_1953_L": {
       "bundled": true
     },
@@ -10803,6 +11088,9 @@
     },
     "41_2024_L": {
       "bundled": true
+    },
+    "41_2026_L": {
+      "url": "text/41_2026_L.txt"
     },
     "42_1952_L": {
       "bundled": true
@@ -11125,6 +11413,12 @@
     "44_2024_L": {
       "bundled": true
     },
+    "44_2025_L": {
+      "url": "text/44_2025_L.txt"
+    },
+    "44_2026_L": {
+      "url": "text/44_2026_L.txt"
+    },
     "45_1954_L": {
       "bundled": true
     },
@@ -11233,6 +11527,9 @@
     "45_2022_L": {
       "bundled": true
     },
+    "45_2025_L": {
+      "url": "text/45_2025_L.txt"
+    },
     "46_1954_L": {
       "bundled": true
     },
@@ -11337,6 +11634,9 @@
     },
     "46_2025_L": {
       "bundled": true
+    },
+    "46_2026_L": {
+      "url": "text/46_2026_L.txt"
     },
     "47_1953_L": {
       "bundled": true
@@ -11698,6 +11998,9 @@
     "49_2024_L": {
       "bundled": true
     },
+    "49_2026_L": {
+      "url": "text/49_2026_L.txt"
+    },
     "4_1953_L": {
       "bundled": true
     },
@@ -11806,6 +12109,9 @@
     "4_2023_L": {
       "bundled": true
     },
+    "4_2026_L": {
+      "url": "text/4_2026_L.txt"
+    },
     "50_1952_L": {
       "bundled": true
     },
@@ -11904,6 +12210,9 @@
     },
     "50_2024_L": {
       "bundled": true
+    },
+    "50_2026_L": {
+      "url": "text/50_2026_L.txt"
     },
     "51_1955_L": {
       "bundled": true
@@ -12262,6 +12571,9 @@
     "53_2024_L": {
       "bundled": true
     },
+    "53_2026_L": {
+      "url": "text/53_2026_L.txt"
+    },
     "54_1952_L": {
       "bundled": true
     },
@@ -12487,6 +12799,9 @@
     "55_2024_L": {
       "bundled": true
     },
+    "55_2026_L": {
+      "url": "text/55_2026_L.txt"
+    },
     "56_1953_L": {
       "bundled": true
     },
@@ -12588,6 +12903,9 @@
     },
     "56_2024_L": {
       "bundled": true
+    },
+    "56_2025_L": {
+      "url": "text/56_2025_L.txt"
     },
     "57_1952_L": {
       "bundled": true
@@ -12705,6 +13023,9 @@
     },
     "57_2022_L": {
       "bundled": true
+    },
+    "57_2025_L": {
+      "url": "text/57_2025_L.txt"
     },
     "58_1952_L": {
       "bundled": true
@@ -12937,6 +13258,9 @@
     "59_2025_L": {
       "bundled": true
     },
+    "59_2026_L": {
+      "url": "text/59_2026_L.txt"
+    },
     "5_1953_L": {
       "bundled": true
     },
@@ -13032,6 +13356,9 @@
     },
     "5_2022_L": {
       "bundled": true
+    },
+    "5_2026_L": {
+      "url": "text/5_2026_L.txt"
     },
     "60_1954_L": {
       "bundled": true
@@ -13162,6 +13489,9 @@
     "60_2025_L": {
       "bundled": true
     },
+    "60_2026_L": {
+      "url": "text/60_2026_L.txt"
+    },
     "61_1954_L": {
       "bundled": true
     },
@@ -13275,6 +13605,9 @@
     },
     "61_2024_L": {
       "bundled": true
+    },
+    "61_2025_L": {
+      "url": "text/61_2025_L.txt"
     },
     "62_1953_L": {
       "bundled": true
@@ -13513,6 +13846,9 @@
     "63_2025_L": {
       "bundled": true
     },
+    "63_2026_L": {
+      "url": "text/63_2026_L.txt"
+    },
     "64_1953_L": {
       "bundled": true
     },
@@ -13735,6 +14071,9 @@
     "65_2025_L": {
       "bundled": true
     },
+    "65_2026_L": {
+      "url": "text/65_2026_L.txt"
+    },
     "66_1953_L": {
       "bundled": true
     },
@@ -13843,6 +14182,9 @@
     "66_2025_L": {
       "bundled": true
     },
+    "66_2026_L": {
+      "url": "text/66_2026_L.txt"
+    },
     "67_1953_L": {
       "bundled": true
     },
@@ -13944,6 +14286,9 @@
     },
     "67_2024_L": {
       "bundled": true
+    },
+    "67_2026_L": {
+      "url": "text/67_2026_L.txt"
     },
     "68_1953_L": {
       "bundled": true
@@ -14049,6 +14394,9 @@
     },
     "68_2025_L": {
       "bundled": true
+    },
+    "68_2026_L": {
+      "url": "text/68_2026_L.txt"
     },
     "69_1956_L": {
       "bundled": true
@@ -14254,6 +14602,9 @@
     "6_2022_L": {
       "bundled": true
     },
+    "6_2026_L": {
+      "url": "text/6_2026_L.txt"
+    },
     "70_1953_L": {
       "bundled": true
     },
@@ -14376,6 +14727,9 @@
     },
     "70_2024_L": {
       "bundled": true
+    },
+    "70_2026_L": {
+      "url": "text/70_2026_L.txt"
     },
     "71_1952_L": {
       "bundled": true
@@ -14809,6 +15163,9 @@
     "74_2024_L": {
       "bundled": true
     },
+    "74_2025_L": {
+      "url": "text/74_2025_L.txt"
+    },
     "75_1955_L": {
       "bundled": true
     },
@@ -15121,6 +15478,9 @@
     "77_2025_L": {
       "bundled": true
     },
+    "77_2026_L": {
+      "url": "text/77_2026_L.txt"
+    },
     "78_1956_L": {
       "bundled": true
     },
@@ -15222,6 +15582,9 @@
     },
     "78_2025_L": {
       "bundled": true
+    },
+    "78_2026_L": {
+      "url": "text/78_2026_L.txt"
     },
     "79_1956_L": {
       "bundled": true
@@ -15420,6 +15783,9 @@
     },
     "7_2022_L": {
       "bundled": true
+    },
+    "7_2025_L": {
+      "url": "text/7_2025_L.txt"
     },
     "80_1952_L": {
       "bundled": true
@@ -15931,6 +16297,9 @@
     "84_2024_L": {
       "bundled": true
     },
+    "84_2025_L": {
+      "url": "text/84_2025_L.txt"
+    },
     "85_1952_L": {
       "bundled": true
     },
@@ -16225,6 +16594,9 @@
     "87_2024_L": {
       "bundled": true
     },
+    "87_2025_L": {
+      "url": "text/87_2025_L.txt"
+    },
     "88_1952_L": {
       "bundled": true
     },
@@ -16428,6 +16800,9 @@
     },
     "89_2025_L": {
       "bundled": true
+    },
+    "89_2026_L": {
+      "url": "text/89_2026_L.txt"
     },
     "8_1953_L": {
       "bundled": true
@@ -16726,6 +17101,9 @@
     "91_2024_L": {
       "bundled": true
     },
+    "91_2025_L": {
+      "url": "text/91_2025_L.txt"
+    },
     "92_1952_L": {
       "bundled": true
     },
@@ -16906,6 +17284,9 @@
     "93_2024_L": {
       "bundled": true
     },
+    "93_2025_L": {
+      "url": "text/93_2025_L.txt"
+    },
     "94_1952_L": {
       "bundled": true
     },
@@ -16995,6 +17376,9 @@
     },
     "94_2025_L": {
       "bundled": true
+    },
+    "94_2026_L": {
+      "url": "text/94_2026_L.txt"
     },
     "95_1957_L": {
       "bundled": true
@@ -17145,6 +17529,9 @@
     },
     "96_2025_L": {
       "bundled": true
+    },
+    "96_2026_L": {
+      "url": "text/96_2026_L.txt"
     },
     "97_1952_L": {
       "bundled": true
@@ -17517,6 +17904,9 @@
     },
     "9_2023_L": {
       "bundled": true
+    },
+    "9_2026_L": {
+      "url": "text/9_2026_L.txt"
     },
     "CIII_2006_R": {
       "bundled": true
