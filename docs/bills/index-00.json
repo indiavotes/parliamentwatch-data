@@ -897,6 +897,118 @@
       "compositeId": "I_2026_R"
     },
     {
+      "billNumber": "CVIII",
+      "billName": "The Designs (Amendment) Bill, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "COMMERCE AND INDUSTRY",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Rajya Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/design-e1228202654041PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": null,
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "CVIII_2026_R"
+    },
+    {
+      "billNumber": "CVII",
+      "billName": "The Geographical Indications of Goods (Registration and Protection) Amendment Bill, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "COMMERCE AND INDUSTRY",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Rajya Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": null,
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "CVII_2026_R"
+    },
+    {
+      "billNumber": "CVI",
+      "billName": "The Railways (Amendment) Bill, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "RAILWAYS",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Rajya Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1228202631852PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee1228202631945PM.pdf?source=legislation",
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "CVI_2026_R"
+    },
+    {
+      "billNumber": "CIX",
+      "billName": "The Trade Marks (Amendment) Bill, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "COMMERCE AND INDUSTRY",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Rajya Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/trade-e1228202654639PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": null,
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "CIX_2026_R"
+    },
+    {
       "billNumber": "CI",
       "billName": "The National Anti-Doping (Amendment) Bill, 2026",
       "billType": "Government",
@@ -909,8 +1021,8 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/eee1221202631703PM.pdf?source=legislation",
       "billPassedInLSDate": null,
       "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
+      "billPassedInRSDate": "2023-12-23 00:00:00.0",
+      "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/NADA-E1228202664026PM.pdf?source=legislation",
       "billPassedInBothHousesFile": null,
       "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee1221202631739PM.pdf?source=legislation",
       "referredToCommitteeDate": null,
@@ -921,7 +1033,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": "Pending",
+      "status": "Passed",
       "compositeId": "CI_2026_R"
     },
     {
@@ -937,8 +1049,8 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/ee1221202630408PM.pdf?source=legislation",
       "billPassedInLSDate": "2026-12-23 00:00:00.0",
       "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
+      "billPassedInRSDate": "2026-12-22 00:00:00.0",
+      "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/EE1228202663922PM.pdf?source=legislation",
       "billPassedInBothHousesFile": null,
       "errataFile": null,
       "referredToCommitteeDate": null,
@@ -1005,7 +1117,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "96_2026_L"
     },
     {
@@ -1061,7 +1173,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "91_2026_L"
     },
     {
@@ -1089,7 +1201,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "90_2026_L"
     },
     {
@@ -1145,7 +1257,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "89_2026_L"
     },
     {
@@ -1257,7 +1369,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "80_2026_L"
     },
     {
@@ -1649,7 +1761,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "6_2026_L"
     },
     {
@@ -1705,7 +1817,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "55_2026_L"
     },
     {
@@ -1789,7 +1901,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "5_2026_L"
     },
     {
@@ -1929,7 +2041,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "4_2026_L"
     },
     {
@@ -1985,7 +2097,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "36_2026_L"
     },
     {
@@ -2013,7 +2125,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "34_2026_L"
     },
     {
@@ -2069,7 +2181,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "32_2026_L"
     },
     {
@@ -2181,7 +2293,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "25_2026_L"
     },
     {
@@ -2237,7 +2349,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "23_2026_L"
     },
     {
@@ -2265,7 +2377,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "22_2026_L"
     },
     {
@@ -2349,7 +2461,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "2_2026_L"
     },
     {
@@ -2407,6 +2519,90 @@
       "billSynopsisFile": null,
       "status": null,
       "compositeId": "189_2026_L"
+    },
+    {
+      "billNumber": "185",
+      "billName": "THE MOTOR VEHICLES (AMENDMENT) BILL, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "ROAD TRANSPORT AND HIGHWAYS",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Lok Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO12282026122929PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": null,
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "185_2026_L"
+    },
+    {
+      "billNumber": "184",
+      "billName": "THE TOBACCO BOARD (AMENDMENT) BILL, 2026",
+      "billType": "Government",
+      "billCategory": "Ordinary Bill",
+      "ministryName": "COMMERCE AND INDUSTRY",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Lok Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO12282026123225PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": null,
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "184_2026_L"
+    },
+    {
+      "billNumber": "183",
+      "billName": "THE NATIONAL HIGHWAYS (AMENDMENT) BILL, 2026",
+      "billType": "Government",
+      "billCategory": "Financial Bill",
+      "ministryName": "ROAD TRANSPORT AND HIGHWAYS",
+      "billYear": 2026,
+      "billIntroducedInHouse": "Lok Sabha",
+      "billIntroducedBy": null,
+      "billIntroducedDate": "2026-12-28 00:00:00.0",
+      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO12282026122647PM.pdf?source=legislation",
+      "billPassedInLSDate": null,
+      "billPassedInLSFile": null,
+      "billPassedInRSDate": null,
+      "billPassedInRSFile": null,
+      "billPassedInBothHousesFile": null,
+      "errataFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Errata/ERRATA12282026122716PM.pdf?source=legislation",
+      "referredToCommitteeDate": null,
+      "reportPresentedDate": null,
+      "reportFile": null,
+      "actNo": null,
+      "actYear": null,
+      "billAssentedDate": null,
+      "billGazettedFile": null,
+      "billSynopsisFile": null,
+      "status": "Pending",
+      "compositeId": "183_2026_L"
     },
     {
       "billNumber": "18",
@@ -2533,7 +2729,7 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/AS INTRO1222202692418PM.pdf?source=legislation",
       "billPassedInLSDate": "2026-12-22 00:00:00.0",
       "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
+      "billPassedInRSDate": "2026-12-23 00:00:00.0",
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
       "errataFile": null,
@@ -2573,7 +2769,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "17_2026_L"
     },
     {
@@ -2645,7 +2841,7 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as intro1221202623108PM.pdf?source=legislation",
       "billPassedInLSDate": "2026-12-24 00:00:00.0",
       "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as passed1224202645808PM.pdf?source=legislation",
-      "billPassedInRSDate": null,
+      "billPassedInRSDate": "2026-12-28 00:00:00.0",
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
       "errataFile": null,
@@ -2673,7 +2869,7 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as intro1221202622845PM.pdf?source=legislation",
       "billPassedInLSDate": "2026-12-24 00:00:00.0",
       "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/aspassed1224202645748PM.pdf?source=legislation",
-      "billPassedInRSDate": null,
+      "billPassedInRSDate": "2026-12-28 00:00:00.0",
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
       "errataFile": null,
@@ -2701,7 +2897,7 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/as intro1221202622613PM.pdf?source=legislation",
       "billPassedInLSDate": "2026-12-24 00:00:00.0",
       "billPassedInLSFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/PassedLoksabha/as passed ls1224202645726PM.pdf?source=legislation",
-      "billPassedInRSDate": null,
+      "billPassedInRSDate": "2026-12-28 00:00:00.0",
       "billPassedInRSFile": null,
       "billPassedInBothHousesFile": null,
       "errataFile": null,
@@ -3273,7 +3469,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "14_2026_L"
     },
     {
@@ -3329,7 +3525,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "138_2026_L"
     },
     {
@@ -3525,7 +3721,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "13_2026_L"
     },
     {
@@ -4001,7 +4197,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "10_2026_L"
     },
     {
@@ -4029,7 +4225,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "1_2026_L"
     },
     {
@@ -6185,7 +6381,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "93_2025_L"
     },
     {
@@ -6241,7 +6437,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "91_2025_L"
     },
     {
@@ -6353,7 +6549,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "87_2025_L"
     },
     {
@@ -6381,7 +6577,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "86_2025_L"
     },
     {
@@ -6437,7 +6633,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "84_2025_L"
     },
     {
@@ -6745,7 +6941,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "74_2025_L"
     },
     {
@@ -6801,7 +6997,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "7_2025_L"
     },
     {
@@ -6997,7 +7193,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "61_2025_L"
     },
     {
@@ -7081,7 +7277,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "57_2025_L"
     },
     {
@@ -7109,7 +7305,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "56_2025_L"
     },
     {
@@ -7277,7 +7473,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "45_2025_L"
     },
     {
@@ -7305,7 +7501,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "44_2025_L"
     },
     {
@@ -7781,7 +7977,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "25_2025_L"
     },
     {
@@ -7977,7 +8173,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "199_2025_L"
     },
     {
@@ -8005,7 +8201,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "198_2025_L"
     },
     {
@@ -8173,7 +8369,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "192_2025_L"
     },
     {
@@ -8201,7 +8397,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "191_2025_L"
     },
     {
@@ -8229,7 +8425,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "190_2025_L"
     },
     {
@@ -8257,7 +8453,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "189_2025_L"
     },
     {
@@ -8285,12 +8481,12 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "188_2025_L"
     },
     {
       "billNumber": "187",
-      "billName": "The Housing Facility for Destitute Senior Citizens, Widows and Orphan Children Bill, 2025.",
+      "billName": "The Provision of Basic Facilities for Neglected Elderly Persons, Widows and Orphans Bill, 2025.",
       "billType": "Private Member",
       "billCategory": "Financial Bill",
       "ministryName": "SOCIAL JUSTICE AND EMPOWERMENT",
@@ -8313,7 +8509,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "187_2025_L"
     },
     {
@@ -8341,7 +8537,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "186_2025_L"
     },
     {
@@ -8369,7 +8565,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "185_2025_L"
     },
     {
@@ -8397,7 +8593,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "184_2025_L"
     },
     {
@@ -8425,7 +8621,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "180_2025_L"
     },
     {
@@ -8453,7 +8649,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "179_2025_L"
     },
     {
@@ -8481,7 +8677,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "175_2025_L"
     },
     {
@@ -8509,7 +8705,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "174_2025_L"
     },
     {
@@ -8537,7 +8733,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "173_2025_L"
     },
     {
@@ -8565,7 +8761,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "172_2025_L"
     },
     {
@@ -8593,7 +8789,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "171_2025_L"
     },
     {
@@ -8621,7 +8817,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "170_2025_L"
     },
     {
@@ -8649,7 +8845,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "169_2025_L"
     },
     {
@@ -9153,7 +9349,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "148_2025_L"
     },
     {
@@ -9293,7 +9489,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "141_2025_L"
     },
     {
@@ -9433,7 +9629,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "13_2025_L"
     },
     {
@@ -9517,7 +9713,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "120_2025_L"
     },
     {
@@ -9545,7 +9741,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "12_2025_L"
     },
     {
@@ -9573,7 +9769,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "119_2025_L"
     },
     {
@@ -9657,7 +9853,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "115_2025_L"
     },
     {
@@ -9993,7 +10189,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "102_2025_L"
     },
     {
@@ -12709,7 +12905,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "96_2024_L"
     },
     {
@@ -12793,7 +12989,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "93_2024_L"
     },
     {
@@ -14221,7 +14417,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "35_2024_L"
     },
     {
@@ -14781,7 +14977,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "264_2024_L"
     },
     {
@@ -14949,7 +15145,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "255_2024_L"
     },
     {
@@ -15061,7 +15257,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "249_2024_L"
     },
     {
@@ -15089,7 +15285,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "248_2024_L"
     },
     {
@@ -15201,7 +15397,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "243_2024_L"
     },
     {
@@ -15229,7 +15425,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "242_2024_L"
     },
     {
@@ -15257,7 +15453,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "241_2024_L"
     },
     {
@@ -15285,7 +15481,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "240_2024_L"
     },
     {
@@ -15341,7 +15537,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "239_2024_L"
     },
     {
@@ -15369,7 +15565,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "235_2024_L"
     },
     {
@@ -15397,7 +15593,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "234_2024_L"
     },
     {
@@ -15425,7 +15621,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "233_2024_L"
     },
     {
@@ -15565,7 +15761,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "229_2024_L"
     },
     {
@@ -15621,7 +15817,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "220_2024_L"
     },
     {
@@ -15761,7 +15957,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "214_2024_L"
     },
     {
@@ -15817,7 +16013,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "211_2024_L"
     },
     {
@@ -15901,7 +16097,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "208_2024_L"
     },
     {
@@ -15929,7 +16125,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "205_2024_L"
     },
     {
@@ -16153,7 +16349,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "190_2024_L"
     },
     {
@@ -16209,7 +16405,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "189_2024_L"
     },
     {
@@ -16293,7 +16489,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "186_2024_L"
     },
     {
@@ -16461,7 +16657,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "176_2024_L"
     },
     {
@@ -16489,7 +16685,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "174_2024_L"
     },
     {
@@ -16545,7 +16741,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "171_2024_L"
     },
     {
@@ -16573,7 +16769,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "170_2024_L"
     },
     {
@@ -16713,7 +16909,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "162_2024_L"
     },
     {
@@ -16909,7 +17105,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "154_2024_L"
     },
     {
@@ -16937,7 +17133,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "152_2024_L"
     },
     {
@@ -17413,7 +17609,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "130_2024_L"
     },
     {
@@ -17469,7 +17665,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": null,
+      "status": "Pending",
       "compositeId": "127_2024_L"
     },
     {
@@ -27803,202 +27999,6 @@
       "billSynopsisFile": null,
       "status": "Lapsed",
       "compositeId": "271_2022_L"
-    },
-    {
-      "billNumber": "27",
-      "billName": "The Farmers Right to Guaranteed Minimum Support Price Realization of Agricultural Produce Bill, 2022",
-      "billType": "Private Member",
-      "billCategory": "Financial Bill",
-      "ministryName": "AGRICULTURE & FARMERS WELFARE",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Feroze Varun Gandhi Shri",
-      "billIntroducedDate": "2022-04-01 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/27 of 2022 as introduced.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "27_2022_L"
-    },
-    {
-      "billNumber": "269",
-      "billName": "The Patharughat National Farmers Memorial Bill, 2022.",
-      "billType": "Private Member",
-      "billCategory": "Financial Bill",
-      "ministryName": "CULTURE",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Saikia Dilip Shri",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/269 OF 2022 AS INTRO84202385702PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "269_2022_L"
-    },
-    {
-      "billNumber": "266",
-      "billName": "The Constitution (Amendment) Bill, 2022 (Amendment of article 85).",
-      "billType": "Private Member",
-      "billCategory": "Ordinary Bill",
-      "ministryName": "PARLIAMENTARY  AFFAIRS",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Shyam Singh Yadav Shri",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/266 of 2022 as intro84202373814PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "266_2022_L"
-    },
-    {
-      "billNumber": "264",
-      "billName": "The Representation of the People (Amendment) Bill, 2022 (Insertion of new Chapter IVA).",
-      "billType": "Private Member",
-      "billCategory": "Ordinary Bill",
-      "ministryName": "LAW AND JUSTICE",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Abdul Khaleque  Shri",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/264 of 2022 as introduced84202374043PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "264_2022_L"
-    },
-    {
-      "billNumber": "263",
-      "billName": "The Mental Healthcare (Amendment) Bill, 2022 (Amendment of section 17, etc.).",
-      "billType": "Private Member",
-      "billCategory": "Ordinary Bill",
-      "ministryName": "HEALTH AND FAMILY WELFARE",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Shrikant Eknath Shinde Dr.",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/263 of 2022 as84202374216PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "263_2022_L"
-    },
-    {
-      "billNumber": "261",
-      "billName": "The Indian Penal Code (Amendment) Bill, 2022 (Insertion of new section 440A).",
-      "billType": "Private Member",
-      "billCategory": "Ordinary Bill",
-      "ministryName": "HOME AFFAIRS",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "Shewale, Shri Rahul Ramesh",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/261 of 2022 as84202375552PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "261_2022_L"
-    },
-    {
-      "billNumber": "260",
-      "billName": "The Anganwadi Worker’s Welfare Bill, 2022.",
-      "billType": "Private Member",
-      "billCategory": "Financial Bill",
-      "ministryName": "WOMEN AND CHILD DEVELOPMENT",
-      "billYear": 2022,
-      "billIntroducedInHouse": "Lok Sabha",
-      "billIntroducedBy": "M. K. Raghavan Shri",
-      "billIntroducedDate": "2023-08-04 00:00:00.0",
-      "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/LSBillTexts/Asintroduced/260 of 2022 (Ev) (As introduced)84202375615PM.pdf?source=legislation",
-      "billPassedInLSDate": null,
-      "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
-      "billPassedInBothHousesFile": null,
-      "errataFile": null,
-      "referredToCommitteeDate": null,
-      "reportPresentedDate": null,
-      "reportFile": null,
-      "actNo": null,
-      "actYear": null,
-      "billAssentedDate": null,
-      "billGazettedFile": null,
-      "billSynopsisFile": null,
-      "status": "Lapsed",
-      "compositeId": "260_2022_L"
     }
   ],
   "count": 1000,

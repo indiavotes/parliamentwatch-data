@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-28T02:06:20Z",
+  "scraped_at": "2026-12-28T14:34:02Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "shard_size": 1000,
   "totals": {
-    "bills": 10093,
-    "with_canonical_pdf": 7656,
-    "with_text": 7480
+    "bills": 10100,
+    "with_canonical_pdf": 7663,
+    "with_text": 7487
   },
   "shards": [
     {
@@ -71,7 +71,7 @@
     },
     {
       "file": "index-10.json",
-      "count": 93,
+      "count": 100,
       "newest_billYear": 1953,
       "oldest_billYear": 1952
     }

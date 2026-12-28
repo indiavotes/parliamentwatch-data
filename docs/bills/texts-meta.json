@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 7480,
-    "shards": 7480,
+    "records_with_text": 7487,
+    "shards": 7487,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 489170,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 7480,
-    "txt_files_removed": 0
+    "txt_files_removed": 7
   },
   "shard_stride": 250,
   "shards": [
@@ -9386,6 +9386,11 @@
       "bytes": 398443
     },
     {
+      "file": "texts-183-2026-0008.json",
+      "count": 1,
+      "bytes": 40065
+    },
+    {
       "file": "texts-184-1980-0007.json",
       "count": 1,
       "bytes": 10853
@@ -9441,6 +9446,11 @@
       "bytes": 51242
     },
     {
+      "file": "texts-184-2026-0008.json",
+      "count": 1,
+      "bytes": 43052
+    },
+    {
       "file": "texts-185-2000-0008.json",
       "count": 1,
       "bytes": 3256
@@ -9479,6 +9489,11 @@
       "file": "texts-185-2025-0008.json",
       "count": 1,
       "bytes": 8730
+    },
+    {
+      "file": "texts-185-2026-0008.json",
+      "count": 1,
+      "bytes": 124554
     },
     {
       "file": "texts-186-1980-0007.json",
@@ -29891,6 +29906,11 @@
       "bytes": 38479
     },
     {
+      "file": "texts-CIX-2026-0008.json",
+      "count": 1,
+      "bytes": 107704
+    },
+    {
       "file": "texts-CV-2006-0008.json",
       "count": 1,
       "bytes": 2992
@@ -29911,6 +29931,11 @@
       "bytes": 9857
     },
     {
+      "file": "texts-CVI-2026-0008.json",
+      "count": 1,
+      "bytes": 30018
+    },
+    {
       "file": "texts-CVII-2006-0008.json",
       "count": 1,
       "bytes": 6410
@@ -29921,9 +29946,19 @@
       "bytes": 10345
     },
     {
+      "file": "texts-CVII-2026-0008.json",
+      "count": 1,
+      "bytes": 80587
+    },
+    {
       "file": "texts-CVIII-2022-0008.json",
       "count": 1,
       "bytes": 57212
+    },
+    {
+      "file": "texts-CVIII-2026-0008.json",
+      "count": 1,
+      "bytes": 82995
     },
     {
       "file": "texts-CX-2006-0008.json",

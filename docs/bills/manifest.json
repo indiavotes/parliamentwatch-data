@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-28T02:06:20Z",
+  "scraped_at": "2026-12-28T14:34:03Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
-    "bills": 10093,
-    "with_intro_pdf": 7627,
-    "with_canonical_pdf": 7656,
-    "with_text": 7480,
+    "bills": 10100,
+    "with_intro_pdf": 7634,
+    "with_canonical_pdf": 7663,
+    "with_text": 7487,
     "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -14,16 +14,16 @@
   "by_status": {
     "Lapsed": 4617,
     "Assented": 3401,
-    "Pending": 702,
-    "(null)": 549,
+    "Pending": 804,
+    "(null)": 453,
     "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 180,
+    "Passed": 181,
     "Negatived": 53
   },
   "by_type": {
     "Private Member": 5650,
-    "Government": 4442,
+    "Government": 4449,
     "(null)": 1
   },
   "year_range": {
@@ -5434,6 +5434,9 @@
     "183_2024_L": {
       "bundled": true
     },
+    "183_2026_L": {
+      "url": "text/183_2026_L.txt"
+    },
     "184_1980_L": {
       "bundled": true
     },
@@ -5467,6 +5470,9 @@
     "184_2025_L": {
       "bundled": true
     },
+    "184_2026_L": {
+      "url": "text/184_2026_L.txt"
+    },
     "185_2000_L": {
       "bundled": true
     },
@@ -5490,6 +5496,9 @@
     },
     "185_2025_L": {
       "bundled": true
+    },
+    "185_2026_L": {
+      "url": "text/185_2026_L.txt"
     },
     "186_1980_L": {
       "bundled": true
@@ -17935,6 +17944,9 @@
     "CIX_2022_R": {
       "bundled": true
     },
+    "CIX_2026_R": {
+      "url": "text/CIX_2026_R.txt"
+    },
     "CI_2006_R": {
       "bundled": true
     },
@@ -17947,17 +17959,26 @@
     "CVIII_2022_R": {
       "bundled": true
     },
+    "CVIII_2026_R": {
+      "url": "text/CVIII_2026_R.txt"
+    },
     "CVII_2006_R": {
       "bundled": true
     },
     "CVII_2022_R": {
       "bundled": true
     },
+    "CVII_2026_R": {
+      "url": "text/CVII_2026_R.txt"
+    },
     "CVI_2006_R": {
       "bundled": true
     },
     "CVI_2022_R": {
       "bundled": true
+    },
+    "CVI_2026_R": {
+      "url": "text/CVI_2026_R.txt"
     },
     "CV_2006_R": {
       "bundled": true
