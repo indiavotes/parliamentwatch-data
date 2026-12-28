@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 14598,
-    "shards": 14598,
+    "records_with_text": 14603,
+    "shards": 14603,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 961291,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 14598,
-    "txt_files_removed": 0
+    "txt_files_removed": 5
   },
   "shard_stride": 250,
   "shards": [
@@ -11486,9 +11486,29 @@
       "bytes": 80005
     },
     {
+      "file": "texts-consumeraffairs-LS18-19-0000.json",
+      "count": 1,
+      "bytes": 222701
+    },
+    {
       "file": "texts-consumeraffairs-LS18-2-0000.json",
       "count": 1,
       "bytes": 47176
+    },
+    {
+      "file": "texts-consumeraffairs-LS18-20-0000.json",
+      "count": 1,
+      "bytes": 225307
+    },
+    {
+      "file": "texts-consumeraffairs-LS18-21-0000.json",
+      "count": 1,
+      "bytes": 127994
+    },
+    {
+      "file": "texts-consumeraffairs-LS18-22-0000.json",
+      "count": 1,
+      "bytes": 137873
     },
     {
       "file": "texts-consumeraffairs-LS18-3-0000.json",
@@ -62764,6 +62784,11 @@
       "file": "texts-socialjustice-LS18-25-0000.json",
       "count": 1,
       "bytes": 92149
+    },
+    {
+      "file": "texts-socialjustice-LS18-26-0000.json",
+      "count": 1,
+      "bytes": 269169
     },
     {
       "file": "texts-socialjustice-LS18-3-0000.json",
