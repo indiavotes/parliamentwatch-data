@@ -1004,7 +1004,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "100_2026_L"
   },
   "101_1952_L": {
@@ -5988,7 +5988,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "106_2026_L"
   },
   "107_1958_L": {
@@ -12512,7 +12512,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "113_2026_L"
   },
   "114_1952_L": {
@@ -13912,7 +13912,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "115_2026_L"
   },
   "116_1952_L": {
@@ -15396,7 +15396,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "117_2026_L"
   },
   "118_1952_L": {
@@ -17944,7 +17944,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "11_2026_L"
   },
   "120_1962_L": {
@@ -19316,7 +19316,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "121_2026_L"
   },
   "122_1952_L": {
@@ -19988,7 +19988,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "122_2026_L"
   },
   "123_1958_L": {
@@ -20688,7 +20688,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "123_2026_L"
   },
   "124_1962_L": {
@@ -23376,7 +23376,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "127_2026_L"
   },
   "128_1952_L": {
@@ -26568,7 +26568,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "130_2026_L"
   },
   "131_1952_L": {
@@ -27968,7 +27968,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "132_2026_L"
   },
   "133_1952_L": {
@@ -29256,7 +29256,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "134_2026_L"
   },
   "135_1952_L": {
@@ -29900,7 +29900,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "135_2026_L"
   },
   "136_1958_L": {
@@ -30544,7 +30544,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "136_2026_L"
   },
   "137_1958_L": {
@@ -31132,7 +31132,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "137_2026_L"
   },
   "138_1958_L": {
@@ -35584,7 +35584,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "143_2026_L"
   },
   "144_1986_L": {
@@ -37908,7 +37908,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "148_2026_L"
   },
   "149_1977_L": {
@@ -41184,7 +41184,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "152_2026_L"
   },
   "153_1967_L": {
@@ -43648,7 +43648,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "157_2026_L"
   },
   "158_1967_L": {
@@ -45944,7 +45944,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "15_2026_L"
   },
   "160_1978_L": {
@@ -46868,7 +46868,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "161_2026_L"
   },
   "162_1978_L": {
@@ -49864,7 +49864,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "169_2026_L"
   },
   "16_1953_L": {
@@ -51040,7 +51040,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "16_2026_L"
   },
   "170_1967_L": {
@@ -52188,7 +52188,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "172_2026_L"
   },
   "173_1967_L": {
@@ -53028,7 +53028,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "174_2026_L"
   },
   "175_1967_L": {
@@ -53392,7 +53392,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "175_2026_L"
   },
   "176_1967_L": {
@@ -60224,7 +60224,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "18_2026_L"
   },
   "190_1980_L": {
@@ -64228,7 +64228,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "19_2026_L"
   },
   "1_1957_L": {
@@ -69100,7 +69100,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "20_2026_L"
   },
   "210_1985_L": {
@@ -72796,7 +72796,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "21_2026_L"
   },
   "220_2000_L": {
@@ -81784,7 +81784,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "24_2026_L"
   },
   "250_2015_L": {
@@ -90156,7 +90156,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "27_2026_L"
   },
   "280_2015_L": {
@@ -94412,7 +94412,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "29_2026_L"
   },
   "2_1953_L": {
@@ -112304,7 +112304,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "39_2026_L"
   },
   "3_1953_L": {
@@ -115636,7 +115636,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "41_2026_L"
   },
   "42_1952_L": {
@@ -119248,7 +119248,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "44_2026_L"
   },
   "45_1954_L": {
@@ -121796,7 +121796,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "46_2026_L"
   },
   "47_1953_L": {
@@ -125576,7 +125576,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "49_2026_L"
   },
   "4_1953_L": {
@@ -127732,7 +127732,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "50_2026_L"
   },
   "51_1955_L": {
@@ -131316,7 +131316,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "53_2026_L"
   },
   "54_1952_L": {
@@ -138512,7 +138512,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "59_2026_L"
   },
   "5_1953_L": {
@@ -140976,7 +140976,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "60_2026_L"
   },
   "61_1954_L": {
@@ -144560,7 +144560,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "63_2026_L"
   },
   "64_1953_L": {
@@ -146940,7 +146940,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "65_2026_L"
   },
   "66_1953_L": {
@@ -148200,7 +148200,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "66_2026_L"
   },
   "67_1953_L": {
@@ -149292,7 +149292,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "67_2026_L"
   },
   "68_1953_L": {
@@ -150412,7 +150412,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "68_2026_L"
   },
   "69_1956_L": {
@@ -153884,7 +153884,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "70_2026_L"
   },
   "71_1952_L": {
@@ -157468,7 +157468,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "73_2026_L"
   },
   "74_1955_L": {
@@ -160660,7 +160660,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "76_2026_L"
   },
   "77_1955_L": {
@@ -161920,7 +161920,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "77_2026_L"
   },
   "78_1956_L": {
@@ -163068,7 +163068,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "78_2026_L"
   },
   "79_1956_L": {
@@ -169620,7 +169620,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "83_2026_L"
   },
   "84_1952_L": {
@@ -182920,7 +182920,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "94_2026_L"
   },
   "95_1957_L": {
@@ -188744,7 +188744,7 @@
     "billAssentedDate": null,
     "billGazettedFile": null,
     "billSynopsisFile": null,
-    "status": null,
+    "status": "Pending",
     "compositeId": "9_2026_L"
   },
   "CIII_2005_R": {
@@ -189461,7 +189461,7 @@
     "billPassedInLSDate": null,
     "billPassedInLSFile": null,
     "billPassedInRSDate": null,
-    "billPassedInRSFile": null,
+    "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/EEE1228202691726PM.pdf?source=legislation",
     "billPassedInBothHousesFile": null,
     "errataFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Errata/ee1228202631945PM.pdf?source=legislation",
     "referredToCommitteeDate": null,
