@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-28T14:34:03Z",
+  "scraped_at": "2026-12-28T20:04:15Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 10100,
@@ -14,8 +14,8 @@
   "by_status": {
     "Lapsed": 4617,
     "Assented": 3401,
-    "Pending": 804,
-    "(null)": 453,
+    "Pending": 860,
+    "(null)": 397,
     "Withdrawn": 365,
     "Removed": 226,
     "Passed": 181,
@@ -5435,7 +5435,7 @@
       "bundled": true
     },
     "183_2026_L": {
-      "url": "text/183_2026_L.txt"
+      "bundled": true
     },
     "184_1980_L": {
       "bundled": true
@@ -5471,7 +5471,7 @@
       "bundled": true
     },
     "184_2026_L": {
-      "url": "text/184_2026_L.txt"
+      "bundled": true
     },
     "185_2000_L": {
       "bundled": true
@@ -5498,7 +5498,7 @@
       "bundled": true
     },
     "185_2026_L": {
-      "url": "text/185_2026_L.txt"
+      "bundled": true
     },
     "186_1980_L": {
       "bundled": true
@@ -17945,7 +17945,7 @@
       "bundled": true
     },
     "CIX_2026_R": {
-      "url": "text/CIX_2026_R.txt"
+      "bundled": true
     },
     "CI_2006_R": {
       "bundled": true
@@ -17960,7 +17960,7 @@
       "bundled": true
     },
     "CVIII_2026_R": {
-      "url": "text/CVIII_2026_R.txt"
+      "bundled": true
     },
     "CVII_2006_R": {
       "bundled": true
@@ -17969,7 +17969,7 @@
       "bundled": true
     },
     "CVII_2026_R": {
-      "url": "text/CVII_2026_R.txt"
+      "bundled": true
     },
     "CVI_2006_R": {
       "bundled": true
@@ -17978,7 +17978,7 @@
       "bundled": true
     },
     "CVI_2026_R": {
-      "url": "text/CVI_2026_R.txt"
+      "bundled": true
     },
     "CV_2006_R": {
       "bundled": true
