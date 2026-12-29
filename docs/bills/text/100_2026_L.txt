@@ -1,0 +1,286 @@
+AS INTRODUCED IN LOK SABHA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+     Bill No. 100 of  2026 
+ 
+ 
+ 
+                     THE RESERVE BANK OF INDIA (AMENDMENT) BILL, 2026  
+ 
+By 
+ 
+    DR. AMOL RAMSING KOLHE, M.P. 
+ 
+A 
+ 
+BILL 
+ 
+further to amend the Reserve Bank of India Act, 1934. 
+ 
+ Be it enacted by Parliament in the Seventy-seventh Year of the 
+Republic of India as follows :- 
+ 
+(1) This Act may be called the Reserve Bank of India (Amendment) 
+Act, 2026. 
+(2) It shall come into force on such date as the Central Government 
+may, by notification in the Official Gazette, appoint. 
+Short title and 
+commencement. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+-2- 
+2. After section 49 of the Reserve Bank of India Act, 1934, the 
+following section shall be inserted, namely:- 
+ 
+ “ 49A. (1) Notwithstanding anything contained in this Act or any 
+agreement or contract to the contrary, the Bank shall ensure that no 
+scheduled bank shall charge its customers on the credit card 
+outstanding,- 
+(a) any amount other than the Annual Percentage Rate which shall 
+be six per cent. in addition to the Repo Rate fixed by the Bank; and 
+(b) interest on penal charges, late fees or previously accrued 
+interest, except on the principal amount of the  outstanding; 
+  (2) The Bank shall, within thirty days of any change in the Repo 
+Rate, notify the revised Annual Percentage Rate to be levied on its 
+customers on the credit card outstanding under sub-section (1). 
+ 
+49B. (1) The Bank shall ensure that every scheduled bank,- 
+     (a) specify a "Debt Trap Warning"  in every monthly billing 
+statement of the Credit Card if the customer has paid only the 
+minimum amount due for three consecutive cycles; 
+     (b) include in the statement of the Credit Card include a table 
+showing the time required to clear the total balance if only the 
+minimum amount due is paid and a fixed monthly installment plan, if 
+any; and 
+     (c) calculate the minimum amount due which shall be  one 
+hundred per cent. of the monthly interest and fees plus at least one per 
+cent of the principal amount of the  outstanding. 
+ 
+49C. (1) The Bank shall empower the existing Integrated 
+Ombudsman of the scheduled banks to adjudicate complaints 
+regarding charge on its customers the credit card outstanding in excess 
+to the Annual Percentage Rate fixed under clause (b) of sub-section(1) 
+of section 49A.  
+ 
+ 
+ 
+Insertion of new 
+sections 49A, 49B, 
+49C and 49D. 
+ 
+Bank to cap on 
+charges in case of 
+credit card 
+outstanding.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Mandatory 
+Amortization 
+Disclosure and 
+calculation of 
+minimum amount 
+due.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Banking 
+Ombudsman to 
+adjudicate 
+complaints 
+regarding charge 
+on its customers 
+on the credit card 
+outstanding in 
+excess to the 
+Annual Percentage 
+Rate. 
+ 
+
+- 3 - 
+(2) The Integrated Ombudsman shall have the power to order a 
+refund by the scheduled banks of any interest collected from its 
+customers on the credit card outstanding in excess to the Annual 
+Percentage Rate fixed under clause (b) of sub-section (1) of section 
+49A. 
+49D. Any scheduled bank charging from its customers in excess to 
+the Annual Percentage Rate fixed under clause (b) of sub-section (1) 
+of section 49A, shall be liable to a penalty which may extend upto 
+rupees one crore per day of violation, in such manner as may be 
+determined by the Bank.”. 
+ 
+ 
+Penalty on 
+scheduled bank 
+charging from its 
+customers in 
+excess to the 
+Annual Percentage 
+Rate. 
+  
+
+ 
+STATEMENT OF OBJECTS AND REASONS 
+ 
+In recent years, the Indian financial landscape has undergone a seismic shift toward 
+unsecured consumer credit. As of 2025, outstanding credit card debt in India has crossed the 
+threshold of rupees 3 lakh crore, growing at a Compound Annual Growth Rate (CAGR) of 
+over 17 per cent. While this expansion has fueled consumption, it has also birthed a chronic 
+"Debt Spiral."  
+Currently, credit card issuers in India operate under a largely deregulated interest 
+regime, where Annual Percentage Rates (APR) frequently range from 36 per cent. to 52 per 
+cent. For a salaried professional, these rates are not merely high, they are mathematically 
+insurmountable. A single emergency purchase or a missed billing cycle can trigger a 
+compounding effect where the interest becomes larger than the principal, effectively "taxing" 
+the citizen’s future income for years to come.  
+The call for a 10 per cent. interest rate cap in the United States, traditionally the 
+world's most capitalistic economy, serves as a global benchmark for consumer protection. 
+The U.S. leadership has recognized that when credit costs become predatory, they cease to 
+be a financial tool and instead become a "rip-off" that stifles economic mobility.  
+In India, the scenario is even more precarious. Unlike the U.S., where the cost of 
+funds for banks is higher, Indian banks enjoy healthy Net Interest Margins (NIM). Charging 
+40 per cent. plus interest on credit cards while offering only 3 per cent, per cent. on savings 
+accounts creates an unconscionable "Interest Spread.". The proposed Bill seeks to harmonize 
+Indian standards with these emerging global norms, ensuring that Indian citizens are 
+protected by the same "Financial Safety Net" as their peers in developed economies  
+The most insidious feature of the current credit card regime is the calculation of the 
+Minimum Amount Due (MAD). Most issuers set the MAD at approximately 5 per cent.  of 
+the outstanding balance. However, when the monthly interest rate is 3.5 per cent.  to 4 per 
+cent., the MAD payment barely scratches the principal. This leads to Negative Amortization 
+- a state where a consumer makes regular payments, yet their total debt increases over time. 
+This practice is deceptive; it gives the consumer a false sense of compliance while the bank 
+secures a "perpetual interest engine." By mandating a "Repo-Plus" cap, this Bill ensures that 
+every payment made by a citizen actually reduces their debt burden.  
+ 
+ 
+ 
+ 
+ 
+
+-2- 
+The excessive household debt is a systemic risk. The Reserve Bank of India (RBI) 
+has recently cautioned that household net financial savings have touched a nearly 50- year 
+low. When a significant portion of a household’s disposable income is diverted toward 
+servicing "usurious" credit card interest, it reduces the capital available for essential 
+consumption on food, healthcare and education on productive investment in small business 
+capital and home ownership. It further affects the social stability where high debt is directly 
+correlated with increased mental stress and decreased labor productivity. 
+ The Supreme Court of India has historically frowned upon usurious lending, noting 
+that such practices are "against public policy." However, in the absence of a specific statutory 
+ceiling for credit cards, banks have exploited the regulatory vacuum. 
+The proposed Bill, therefore, seeks to amend the Reserve Bank of India Act, 1934 
+with a view to ensure that the scheduled banks remain profitable by maintaining a fair spread 
+over their cost of funds and consumers remain protected from arbitrary and predatory rate 
+hikes on the credit card interests by,- 
+(a) putting a cap an Annual Percentage Rate which shall be six per cent. in addition 
+to the Repo Rate fixed by the Bank to be charged by the scheduled banks on its 
+customers on the credit card outstanding; 
+(b) making an obligation the scheduled banks  for  mandatory amortization 
+disclosure and calculation of minimum amount due on the credit card 
+outstandings; 
+(c)  empowering existing Banking Ombudsman the scheduled banks  to adjudicate 
+complaints regarding charge on its customers on the credit card outstanding in 
+excess to the proposed Annual Percentage Rate; and 
+(d) imposing penalty on scheduled bank charging from its customers on the  credit 
+card outstanding in excess to the proposed Annual Percentage Rate. 
+ 
+ Hence this Bill.  
+  
+NEW DELHI;  
+                                                     AMOL RAMSING KOLHE 
+January 21, 2026. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+LOK SABHA 
+ 
+ 
+ 
+ 
+ 
+ 
+------ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+A 
+ 
+ 
+ 
+ 
+BILL 
+ 
+ 
+ 
+ 
+ 
+ 
+                further to amend the Reserve Bank of India Act, 1934. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+----------  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+(Dr. Amol Ramsing Kolhe, M.P.) 
+ 
