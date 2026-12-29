@@ -11,6 +11,9 @@
 # below also match.
 /*
   Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Vary: Origin
+  X-Robots-Tag: noindex
 
 # JSON metadata changes on every backfill run (a few times a day during
 # backfill, once daily steady-state). Short edge cache + revalidation
