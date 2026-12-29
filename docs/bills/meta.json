@@ -1,46 +1,50 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "last_update": "2026-12-29T04:13:35Z",
+  "last_update": "2026-12-29T13:44:04Z",
   "total": 10100,
-  "with_text": 7487,
+  "with_text": 7504,
   "in_rate_limit_cooldown": false,
   "cooldown_remaining_seconds": null,
   "search_bundle": {
-    "shard_count": 3,
+    "shard_count": 4,
     "shards": [
       "search-bundle-00.json",
       "search-bundle-01.json",
-      "search-bundle-02.json"
+      "search-bundle-02.json",
+      "search-bundle-03.json"
     ],
     "shard_sizes": {
-      "search-bundle-00.json": 11749657,
-      "search-bundle-01.json": 11848218,
-      "search-bundle-02.json": 11750641
+      "search-bundle-00.json": 8841170,
+      "search-bundle-01.json": 8858566,
+      "search-bundle-02.json": 8911200,
+      "search-bundle-03.json": 8824066
     },
-    "total": 7487,
-    "truncated": 5005,
+    "total": 7504,
+    "truncated": 5020,
     "head_chars": 5000,
-    "size_bytes": 35348516,
-    "max_shard_bytes": 11848218
+    "size_bytes": 35435002,
+    "max_shard_bytes": 8911200
   },
   "search_index": {
-    "shard_count": 3,
+    "shard_count": 4,
     "shards": [
       "search-index-00.json",
       "search-index-01.json",
-      "search-index-02.json"
+      "search-index-02.json",
+      "search-index-03.json"
     ],
     "shard_sizes": {
-      "search-index-00.json": 4054779,
-      "search-index-01.json": 3901478,
-      "search-index-02.json": 3667358
+      "search-index-00.json": 3376001,
+      "search-index-01.json": 2984311,
+      "search-index-02.json": 3281725,
+      "search-index-03.json": 3006733
     },
-    "report_count": 7487,
-    "vocab_size": 85227,
-    "total_postings": 3200667,
-    "size_bytes": 11623615,
-    "max_shard_bytes": 4054779,
+    "report_count": 7504,
+    "vocab_size": 85275,
+    "total_postings": 3209235,
+    "size_bytes": 12648770,
+    "max_shard_bytes": 3376001,
     "freq_cutoff_low": 2,
-    "freq_cutoff_high": 6738
+    "freq_cutoff_high": 6753
   }
 }

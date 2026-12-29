@@ -1,12 +1,12 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2026-12-29T04:13:10Z",
+  "scraped_at": "2026-12-29T13:43:49Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 10100,
-    "with_intro_pdf": 7634,
-    "with_canonical_pdf": 7663,
-    "with_text": 7487,
+    "with_intro_pdf": 7651,
+    "with_canonical_pdf": 7680,
+    "with_text": 7504,
     "became_law": 3460,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
@@ -15,10 +15,10 @@
     "Lapsed": 4617,
     "Assented": 3401,
     "Pending": 860,
-    "(null)": 397,
+    "(null)": 396,
     "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 181,
+    "Passed": 182,
     "Negatived": 53
   },
   "by_type": {
@@ -120,6 +120,9 @@
     },
     "100_2024_L": {
       "bundled": true
+    },
+    "100_2026_L": {
+      "url": "text/100_2026_L.txt"
     },
     "101_1952_L": {
       "bundled": true
@@ -1645,6 +1648,9 @@
     "119_2023_L": {
       "bundled": true
     },
+    "119_2025_L": {
+      "url": "text/119_2025_L.txt"
+    },
     "11_1953_L": {
       "bundled": true
     },
@@ -1741,6 +1747,9 @@
     "11_2023_L": {
       "bundled": true
     },
+    "11_2026_L": {
+      "url": "text/11_2026_L.txt"
+    },
     "120_1962_L": {
       "bundled": true
     },
@@ -1812,6 +1821,9 @@
     },
     "120_2023_L": {
       "bundled": true
+    },
+    "120_2025_L": {
+      "url": "text/120_2025_L.txt"
     },
     "121_1962_L": {
       "bundled": true
@@ -7150,6 +7162,9 @@
     "229_2022_L": {
       "bundled": true
     },
+    "229_2024_L": {
+      "url": "text/229_2024_L.txt"
+    },
     "22_1953_L": {
       "bundled": true
     },
@@ -7275,6 +7290,9 @@
     },
     "22_2025_L": {
       "bundled": true
+    },
+    "22_2026_L": {
+      "url": "text/22_2026_L.txt"
     },
     "230_2015_L": {
       "bundled": true
@@ -7641,6 +7659,9 @@
     },
     "243_2022_L": {
       "bundled": true
+    },
+    "243_2024_L": {
+      "url": "text/243_2024_L.txt"
     },
     "244_2015_L": {
       "bundled": true
@@ -9793,6 +9814,9 @@
     "32_2025_L": {
       "bundled": true
     },
+    "32_2026_L": {
+      "url": "text/32_2026_L.txt"
+    },
     "330_2015_L": {
       "bundled": true
     },
@@ -10443,6 +10467,9 @@
     },
     "36_2025_L": {
       "bundled": true
+    },
+    "36_2026_L": {
+      "url": "text/36_2026_L.txt"
     },
     "370_2019_L": {
       "bundled": true
@@ -15070,6 +15097,9 @@
     "73_2025_L": {
       "bundled": true
     },
+    "73_2026_L": {
+      "url": "text/73_2026_L.txt"
+    },
     "74_1955_L": {
       "bundled": true
     },
@@ -15375,6 +15405,9 @@
     },
     "76_2025_L": {
       "bundled": true
+    },
+    "76_2026_L": {
+      "url": "text/76_2026_L.txt"
     },
     "77_1955_L": {
       "bundled": true
@@ -15895,6 +15928,9 @@
     "80_2025_L": {
       "bundled": true
     },
+    "80_2026_L": {
+      "url": "text/80_2026_L.txt"
+    },
     "81_1957_L": {
       "bundled": true
     },
@@ -16201,6 +16237,9 @@
     "83_2025_L": {
       "bundled": true
     },
+    "83_2026_L": {
+      "url": "text/83_2026_L.txt"
+    },
     "84_1952_L": {
       "bundled": true
     },
@@ -16500,6 +16539,9 @@
     },
     "86_2024_L": {
       "bundled": true
+    },
+    "86_2025_L": {
+      "url": "text/86_2025_L.txt"
     },
     "87_1952_L": {
       "bundled": true
@@ -17008,6 +17050,9 @@
     "90_2025_L": {
       "bundled": true
     },
+    "90_2026_L": {
+      "url": "text/90_2026_L.txt"
+    },
     "91_1952_L": {
       "bundled": true
     },
@@ -17112,6 +17157,9 @@
     },
     "91_2025_L": {
       "bundled": true
+    },
+    "91_2026_L": {
+      "url": "text/91_2026_L.txt"
     },
     "92_1952_L": {
       "bundled": true
@@ -17631,6 +17679,9 @@
     },
     "97_2024_L": {
       "bundled": true
+    },
+    "97_2025_L": {
+      "url": "text/97_2025_L.txt"
     },
     "97_2026_L": {
       "bundled": true
