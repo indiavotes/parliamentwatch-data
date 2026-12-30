@@ -937,8 +937,8 @@
       "billIntroducedFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/GI-e1228202653741PM.pdf?source=legislation",
       "billPassedInLSDate": null,
       "billPassedInLSFile": null,
-      "billPassedInRSDate": null,
-      "billPassedInRSFile": null,
+      "billPassedInRSDate": "2026-12-29 00:00:00.0",
+      "billPassedInRSFile": "https://sansad.in/getFile/BillsTexts/RSBillTexts/PassedRajyaSabha/ee1229202692717PM.pdf?source=legislation",
       "billPassedInBothHousesFile": null,
       "errataFile": null,
       "referredToCommitteeDate": null,
@@ -949,7 +949,7 @@
       "billAssentedDate": null,
       "billGazettedFile": null,
       "billSynopsisFile": null,
-      "status": "Pending",
+      "status": "Passed",
       "compositeId": "CVII_2026_R"
     },
     {
