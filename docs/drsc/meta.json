@@ -1,11 +1,11 @@
 {
   "version": "1.2",
-  "generated_at": "2026-12-29T16:37:04Z",
+  "generated_at": "2026-12-30T01:30:11Z",
   "lok_sabhas": [
     18
   ],
-  "total_reports": 14813,
-  "total_with_text": 14603,
+  "total_reports": 14822,
+  "total_with_text": 14612,
   "search_bundle": {
     "shard_count": 6,
     "shards": [
@@ -17,18 +17,18 @@
       "search-bundle-05.json"
     ],
     "shard_sizes": {
-      "search-bundle-00.json": 13316933,
-      "search-bundle-01.json": 12435627,
-      "search-bundle-02.json": 12849108,
-      "search-bundle-03.json": 12994010,
-      "search-bundle-04.json": 13112256,
-      "search-bundle-05.json": 13068150
+      "search-bundle-00.json": 13327920,
+      "search-bundle-01.json": 12447193,
+      "search-bundle-02.json": 12860130,
+      "search-bundle-03.json": 13004621,
+      "search-bundle-04.json": 13123518,
+      "search-bundle-05.json": 13062880
     },
-    "total": 14603,
-    "truncated": 14267,
+    "total": 14612,
+    "truncated": 14276,
     "head_chars": 5000,
-    "size_bytes": 77776084,
-    "max_shard_bytes": 13316933
+    "size_bytes": 77826262,
+    "max_shard_bytes": 13327920
   },
   "search_index": {
     "shard_count": 6,
@@ -41,19 +41,19 @@
       "search-index-05.json"
     ],
     "shard_sizes": {
-      "search-index-00.json": 20951728,
-      "search-index-01.json": 15669819,
-      "search-index-02.json": 19469450,
-      "search-index-03.json": 16000306,
-      "search-index-04.json": 15111059,
-      "search-index-05.json": 17092485
+      "search-index-00.json": 20955371,
+      "search-index-01.json": 15688199,
+      "search-index-02.json": 19483601,
+      "search-index-03.json": 16027580,
+      "search-index-04.json": 15106634,
+      "search-index-05.json": 17090118
     },
-    "report_count": 14603,
-    "vocab_size": 405849,
-    "total_postings": 30648800,
-    "size_bytes": 104294847,
-    "max_shard_bytes": 20951728,
+    "report_count": 14612,
+    "vocab_size": 405932,
+    "total_postings": 30668281,
+    "size_bytes": 104351503,
+    "max_shard_bytes": 20955371,
     "freq_cutoff_low": 2,
-    "freq_cutoff_high": 13142
+    "freq_cutoff_high": 13150
   }
 }

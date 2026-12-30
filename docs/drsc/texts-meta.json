@@ -4,14 +4,14 @@
   "r2_origin": null,
   "schema": 2,
   "totals": {
-    "records_with_text": 14603,
-    "shards": 14603,
+    "records_with_text": 14612,
+    "shards": 14612,
     "r2_fallback": 0,
-    "total_text_bytes": 0,
+    "total_text_bytes": 1599564,
     "missing_files": 0,
     "skipped_oversize_no_r2": 0,
     "from_existing_shards": 14603,
-    "txt_files_removed": 0
+    "txt_files_removed": 9
   },
   "shard_stride": 250,
   "shards": [
@@ -2461,6 +2461,26 @@
       "bytes": 117930
     },
     {
+      "file": "texts-chemicals-LS18-35-0000.json",
+      "count": 1,
+      "bytes": 112824
+    },
+    {
+      "file": "texts-chemicals-LS18-36-0000.json",
+      "count": 1,
+      "bytes": 63815
+    },
+    {
+      "file": "texts-chemicals-LS18-37-0000.json",
+      "count": 1,
+      "bytes": 125111
+    },
+    {
+      "file": "texts-chemicals-LS18-38-0000.json",
+      "count": 1,
+      "bytes": 83361
+    },
+    {
       "file": "texts-chemicals-LS18-4-0000.json",
       "count": 1,
       "bytes": 148097
@@ -3549,6 +3569,11 @@
       "file": "texts-coal-LS18-33-0000.json",
       "count": 1,
       "bytes": 111258
+    },
+    {
+      "file": "texts-coal-LS18-34-0000.json",
+      "count": 1,
+      "bytes": 190436
     },
     {
       "file": "texts-coal-LS18-4-0000.json",
@@ -22531,6 +22556,11 @@
       "bytes": 152551
     },
     {
+      "file": "texts-energy-LS18-15-0000.json",
+      "count": 1,
+      "bytes": 108549
+    },
+    {
       "file": "texts-energy-LS18-2-0000.json",
       "count": 1,
       "bytes": 113235
@@ -24894,6 +24924,11 @@
       "file": "texts-finance-LS18-45-0000.json",
       "count": 1,
       "bytes": 158165
+    },
+    {
+      "file": "texts-finance-LS18-46-0000.json",
+      "count": 1,
+      "bytes": 690741
     },
     {
       "file": "texts-finance-LS18-5-0000.json",
@@ -51944,6 +51979,16 @@
       "file": "texts-ruraldevelopment-LS18-44-0000.json",
       "count": 1,
       "bytes": 103815
+    },
+    {
+      "file": "texts-ruraldevelopment-LS18-45-0000.json",
+      "count": 1,
+      "bytes": 143956
+    },
+    {
+      "file": "texts-ruraldevelopment-LS18-46-0000.json",
+      "count": 1,
+      "bytes": 111311
     },
     {
       "file": "texts-ruraldevelopment-LS18-5-0000.json",
