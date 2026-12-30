@@ -4,6 +4,19 @@
       "committee": "estimates",
       "committee_name": "Estimates",
       "lok_sabha": 18,
+      "report_number": 11,
+      "title": "Promotion of Medical Tourism and Medical Value Travel with focus on Heal in India and Heal by India Initiatives",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": null,
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Estimates/18_Estimates_11.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Estimates/18_Estimates_11(hindi).pdf?source=app"
+    },
+    {
+      "committee": "estimates",
+      "committee_name": "Estimates",
+      "lok_sabha": 18,
       "report_number": 10,
       "title": "Budget and Policy aspects for providing Affordable and Quality Education in the Country including Review of Central Board of Secondary Education",
       "presented_in_ls": "10-Aug-2026",
@@ -8649,6 +8662,45 @@
     }
   ],
   "copu": [
+    {
+      "committee": "copu",
+      "committee_name": "Public Undertakings",
+      "lok_sabha": 18,
+      "report_number": 39,
+      "title": "Action Taken by the Government on the Observations/Recommendations contained in the Twenty-Ninth Report (18th Lok Sabha) on Performance Audit Report No. 20 of 2023 on Storage Management and Movement of Foodgrains by Food Corporation of India",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Public Undertakings/18_Public_Undertakings_39.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Public Undertakings/18_Public_Undertakings_39(hindi).pdf?source=app"
+    },
+    {
+      "committee": "copu",
+      "committee_name": "Public Undertakings",
+      "lok_sabha": 18,
+      "report_number": 38,
+      "title": "Action Taken by the Government on the\r\nObservations/Recommendations contained in the Eighteenth Report\r\nof the Committee on Public Undertakings (18th Lok Sabha) on\r\nSagarmala Finance Corporation Limited",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Public Undertakings/18_Public_Undertakings_38.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Public Undertakings/18_Public_Undertakings_38(hindi).pdf?source=app"
+    },
+    {
+      "committee": "copu",
+      "committee_name": "Public Undertakings",
+      "lok_sabha": 18,
+      "report_number": 37,
+      "title": "Land Holding Optimization in Select CPSUs",
+      "presented_in_ls": "29-Dec-2026",
+      "laid_in_rs": "29-Dec-2026",
+      "date_of_presentation": null,
+      "date_of_adoption": null,
+      "pdf_url": "https://sansad.in/getFile/app/lsscommittee/Public Undertakings/18_Public_Undertakings_37.pdf?source=app",
+      "pdf_url_hindi": "https://sansad.in/getFile/app/committee_hindi/Public Undertakings/18_Public_Undertakings_37(hindi).pdf?source=app"
+    },
     {
       "committee": "copu",
       "committee_name": "Public Undertakings",
