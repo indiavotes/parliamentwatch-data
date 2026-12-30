@@ -848,6 +848,30 @@
     "file_size_mb": 13.34,
     "detail_url": "https://cag.gov.in/en/audit-report/details/125921"
   },
+  "125911": {
+    "id": 125911,
+    "title": "Report of the Comptroller and Auditor General of India for the year ended March 2024 Union Government Scientific and Environmental Ministries/Departments Report No. 17 of 2026 (Compliance Audit)",
+    "report_no": "17 of 2026",
+    "report_type": "Compliance Audit",
+    "gov_type": "Union",
+    "department": "Scientific Department",
+    "date_tabled": "Wed 12 Aug, 2026",
+    "year": 2026,
+    "file_size_mb": 0.0,
+    "detail_url": "https://cag.gov.in/en/audit-report/details/125911"
+  },
+  "125909": {
+    "id": 125909,
+    "title": "Report of the Comptroller and Auditor General of India on Green India Mission Union Government Ministry of Environment, Forest and Climate Change Report No. 4 of 2026 (Performance Audit)",
+    "report_no": "4 of 2026",
+    "report_type": "Performance Audit",
+    "gov_type": "Union",
+    "department": "Scientific Department",
+    "date_tabled": "Wed 12 Aug, 2026",
+    "year": 2026,
+    "file_size_mb": 0.0,
+    "detail_url": "https://cag.gov.in/en/audit-report/details/125909"
+  },
   "125907": {
     "id": 125907,
     "title": "Government of National Capital Territory of Delhi Report No 1 of 2026",
