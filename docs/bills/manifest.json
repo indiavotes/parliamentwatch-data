@@ -1,24 +1,24 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2027-01-01T02:42:17Z",
+  "scraped_at": "2027-01-01T13:49:11Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 10100,
     "with_intro_pdf": 7651,
     "with_canonical_pdf": 7680,
     "with_text": 7504,
-    "became_law": 3460,
+    "became_law": 3462,
     "with_drsc_report_link": 29,
     "with_gazette_link": 717
   },
   "by_status": {
     "Lapsed": 4617,
-    "Assented": 3401,
+    "Assented": 3403,
     "Pending": 859,
     "(null)": 396,
     "Withdrawn": 365,
     "Removed": 226,
-    "Passed": 183,
+    "Passed": 181,
     "Negatived": 53
   },
   "by_type": {
