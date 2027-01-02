@@ -1,6 +1,6 @@
 {
   "scraper_version": "bills.sansad.scraper/0.2",
-  "scraped_at": "2027-01-01T17:23:59Z",
+  "scraped_at": "2027-01-02T02:02:47Z",
   "source": "https://sansad.in/api_rs/legislation/getBills",
   "totals": {
     "bills": 10100,
